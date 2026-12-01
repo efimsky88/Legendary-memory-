@@ -4,7 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Мастерская фотокерамики «Легенда» — мемориальные таблички и портреты на памятник в Тольятти и по России</title>
-  <meta name="description" content="Изготовление керамических и металлокерамических портретов и табличек на памятник в Тольятти с доставкой по России. Высокотемпературный обжиг 850 °C, бесплатный макет до оплаты." />
+  <meta name="description" content="Изготовление долговечных керамических и металлокерамических портретов и табличек на памятник в Тольятти с доставкой по России. Высокотемпературный обжиг 850 °C, срок службы 30–50+ лет, бесплатный макет до оплаты." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Мастерская фотокерамики «Легенда» — портреты и таблички на памятник" />
+  <meta property="og:description" content="Долговечная фотокерамика со сроком службы более 30–50 лет (обжиг 850 °C). Овалы, прямоугольники и арки. Бесплатный макет до оплаты. Тольятти и доставка по РФ." />
+  <meta property="og:image" content="https://efimsky88.github.io/Legendary-memory-/IMG-20250930-WA0005.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Мастерская фотокерамики «Легенда»",
+    "description": "Изготовление долговечных керамических и металлокерамических портретов и табличек на памятники методом высокотемпературного обжига 850 °C.",
+    "telephone": "+7-908-406-24-76",
+    "email": "efim-t@yandex.ru",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Тольятти",
+      "addressCountry": "RU"
+    },
+    "areaServed": "RU",
+    "priceRange": "от 600 ₽"
+  }
+  </script>
   <style>
     :root {
       --bg: #F7F5F0;
@@ -14,6 +35,7 @@
       --text-muted: #5C626B;
       --accent: #8C6D46;
       --accent-hover: #735836;
+      --accent-soft: #FBF8F3;
       --border: #DCD6CA;
       --shadow: 0 10px 30px rgba(31, 34, 38, 0.06);
       --radius: 14px;
@@ -88,7 +110,7 @@
 
     nav {
       display: flex;
-      gap: 20px;
+      gap: 18px;
       align-items: center;
       flex-wrap: wrap;
     }
@@ -176,7 +198,7 @@
       font-size: 17px;
       color: var(--text-muted);
       margin-bottom: 26px;
-      max-width: 580px;
+      max-width: 590px;
     }
 
     .hero-actions {
@@ -218,14 +240,14 @@
 
     .hero-facts {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 14px;
       padding-top: 20px;
       border-top: 1px solid var(--border);
     }
 
-    .fact strong { display: block; font-size: 18px; color: var(--text); }
-    .fact span { font-size: 13px; color: var(--text-muted); }
+    .fact strong { display: block; font-size: 17px; color: var(--text); }
+    .fact span { font-size: 12.5px; color: var(--text-muted); }
 
     .hero-card {
       background: var(--surface);
@@ -251,7 +273,86 @@
     section { padding: 56px 0; }
     .section-head { margin-bottom: 32px; }
     .section-head h2 { font-size: 30px; margin-bottom: 8px; }
-    .section-head p { color: var(--text-muted); font-size: 16px; }
+    .section-head p { color: var(--text-muted); font-size: 16px; max-width: 780px; }
+
+    /* Durability & Materials */
+    .durability-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    .dur-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .dur-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .dur-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .dur-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--surface-alt);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .dur-card h3 { font-size: 19px; margin-bottom: 8px; }
+    .dur-card p { font-size: 14px; color: var(--text-muted); }
+
+    .compare-table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+
+    table.compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 600px;
+      font-size: 14px;
+    }
+
+    table.compare-table th, table.compare-table td {
+      padding: 14px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--surface-alt);
+    }
+
+    table.compare-table th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    table.compare-table tr:last-child td { border-bottom: none; }
 
     .works-grid {
       display: grid;
@@ -267,6 +368,12 @@
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .work-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(31, 34, 38, 0.09);
     }
 
     .work-img-wrap {
@@ -285,6 +392,23 @@
       height: 100%;
       object-fit: contain;
       display: block;
+      transition: transform 0.25s;
+    }
+
+    .work-img-wrap:hover img {
+      transform: scale(1.02);
+    }
+
+    .work-zoom-hint {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(31, 34, 38, 0.72);
+      color: #fff;
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      pointer-events: none;
     }
 
     .work-fallback {
@@ -339,8 +463,10 @@
       font-weight: 600;
       cursor: pointer;
       color: var(--text);
+      transition: all 0.2s;
     }
 
+    .tab-btn:hover { border-color: var(--accent); }
     .tab-btn.active {
       background: var(--accent);
       color: #fff;
@@ -362,11 +488,64 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 14px;
+      position: relative;
+      box-shadow: var(--shadow);
     }
 
-    .cat-card h3 { font-size: 19px; }
+    .cat-card.featured {
+      border: 2px solid var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .popular-ribbon {
+      position: absolute;
+      top: -11px;
+      right: 18px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.02em;
+    }
+
+    .cat-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .shape-badge-icon {
+      width: 34px;
+      height: 42px;
+      border: 2px solid var(--accent);
+      background: #fff;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .shape-badge-icon.oval { border-radius: 50%; }
+    .shape-badge-icon.rect-v { border-radius: 4px; }
+    .shape-badge-icon.rect-h { width: 42px; height: 32px; border-radius: 4px; margin-top: 6px; }
+    .shape-badge-icon.arch { border-radius: 18px 18px 4px 4px; }
+
+    .cat-card h3 { font-size: 18.5px; }
     .cat-meta { font-size: 14px; color: var(--text-muted); }
     .cat-price { font-size: 22px; font-weight: 700; color: var(--accent); }
+
+    .custom-size-banner {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow);
+    }
 
     .builder-wrap {
       background: var(--surface);
@@ -382,19 +561,57 @@
     .preview-stage {
       background: var(--surface-alt);
       border-radius: 12px;
-      padding: 28px;
+      padding: 22px 24px 26px;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
-      min-height: 430px;
+      justify-content: space-between;
+      min-height: 460px;
+      transition: background 0.3s, color 0.3s;
+      border: 1px solid var(--border);
+    }
+
+    .preview-stage.granite-dark {
+      background: radial-gradient(circle at 35% 25%, #2e3238 0%, #16181b 100%);
+      border-color: #2c3036;
+    }
+
+    .preview-stage.granite-dark .stage-caption {
+      color: #c5c9d0;
+    }
+
+    .stage-switcher {
+      display: flex;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .stage-btn {
+      border: none;
+      background: transparent;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text);
+      transition: all 0.2s;
+    }
+
+    .stage-btn.active {
+      background: var(--accent);
+      color: #fff;
     }
 
     .plaque-preview {
       width: 240px;
       height: 320px;
       background: radial-gradient(circle at 30% 25%, #ffffff 0%, #f1efe9 100%);
-      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.16), inset 0 0 0 3px #e2ddd2;
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22), inset 0 0 0 3px #e2ddd2;
       border-radius: 50%;
       position: relative;
       display: flex;
@@ -407,9 +624,17 @@
       transition: all 0.25s;
     }
 
+    .preview-stage.granite-dark .plaque-preview {
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(255, 255, 255, 0.14);
+    }
+
     .plaque-preview.rect-v { border-radius: 10px; width: 230px; height: 310px; }
     .plaque-preview.rect-h { border-radius: 10px; width: 310px; height: 220px; }
     .plaque-preview.arch { border-radius: 120px 120px 10px 10px; width: 235px; height: 315px; }
+
+    .plaque-preview.font-serif { font-family: Georgia, "Times New Roman", serif; }
+    .plaque-preview.font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .plaque-preview.font-italic { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
 
     .plaque-ornament {
       position: absolute;
@@ -429,6 +654,25 @@
       display: block;
       border: 1.5px solid #222;
     }
+
+    .corner-flourish {
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      pointer-events: none;
+      display: none;
+      z-index: 2;
+      color: #222;
+    }
+
+    .plaque-preview.show-corners .corner-flourish {
+      display: block;
+    }
+
+    .cf-tl { top: 13px; left: 13px; }
+    .cf-tr { top: 13px; right: 13px; transform: scaleX(-1); }
+    .cf-bl { bottom: 13px; left: 13px; transform: scaleY(-1); }
+    .cf-br { bottom: 13px; right: 13px; transform: scale(-1, -1); }
 
     .hole {
       position: absolute;
@@ -480,20 +724,36 @@
     .plaque-dates { font-size: 12px; font-weight: 700; margin-top: 5px; letter-spacing: 0.03em; }
     .plaque-epitaph { font-size: 11px; font-style: italic; margin-top: 4px; color: #3a3a3a; }
 
-    .controls-grid { display: flex; flex-direction: column; gap: 16px; }
+    .controls-grid { display: flex; flex-direction: column; gap: 15px; }
     .field-group label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
 
     .pill-row { display: flex; gap: 8px; flex-wrap: wrap; }
     .pill {
-      padding: 8px 14px;
+      padding: 8px 13px;
       border: 1px solid var(--border);
       background: var(--bg);
       border-radius: 8px;
       font-size: 13px;
       font-weight: 600;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.2s;
     }
+    .pill:hover { border-color: var(--accent); }
     .pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    .pill-shape-ico {
+      display: inline-block;
+      width: 12px;
+      height: 15px;
+      border: 1.5px solid currentColor;
+    }
+    .pill-shape-ico.oval { border-radius: 50%; }
+    .pill-shape-ico.rect-v { border-radius: 2px; }
+    .pill-shape-ico.rect-h { width: 15px; height: 11px; border-radius: 2px; }
+    .pill-shape-ico.arch { border-radius: 7px 7px 2px 2px; }
 
     .input-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     input[type="text"], input[type="tel"], select, textarea {
@@ -549,6 +809,13 @@
       padding: 20px;
     }
 
+    .step-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
     .step-num {
       width: 32px;
       height: 32px;
@@ -559,7 +826,83 @@
       align-items: center;
       justify-content: center;
       font-weight: 700;
-      margin-bottom: 12px;
+    }
+
+    .step-ico {
+      color: var(--accent);
+      opacity: 0.85;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 22px;
+      color: var(--accent);
+      font-weight: 700;
+      line-height: 1;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+
+    details.faq-item p {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--surface-alt);
+      font-size: 14.5px;
+      color: var(--text-muted);
+    }
+
+    /* Mobile floating contact bar */
+    .mobile-sticky-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 90;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      gap: 10px;
+      box-shadow: 0 -6px 20px rgba(0,0,0,0.08);
+    }
+
+    .mobile-sticky-bar a, .mobile-sticky-bar button {
+      flex: 1;
+      padding: 11px 10px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
     }
 
     footer {
@@ -654,14 +997,17 @@
     }
 
     @media (max-width: 900px) {
-      .hero-grid, .builder-wrap, .footer-grid { grid-template-columns: 1fr; }
+      .hero-grid, .builder-wrap, .footer-grid, .durability-grid { grid-template-columns: 1fr; }
       .works-grid, .catalog-grid { grid-template-columns: repeat(2, 1fr); }
       .steps-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-facts { grid-template-columns: repeat(2, 1fr); }
     }
 
     @media (max-width: 600px) {
       .works-grid, .catalog-grid, .steps-grid, .input-row, .checks { grid-template-columns: 1fr; }
       .hero h1 { font-size: 29px; }
+      .mobile-sticky-bar { display: flex; }
+      footer { padding-bottom: 84px; }
     }
   </style>
 </head>
@@ -678,10 +1024,11 @@
     </a>
 
     <nav>
+      <a href="#durability">Надёжность</a>
       <a href="#works">Примеры работ</a>
       <a href="#catalog">Размеры и цены</a>
       <a href="#builder">Конструктор</a>
-      <a href="#steps">Как заказать</a>
+      <a href="#faq">Вопросы</a>
     </nav>
 
     <div class="header-contacts">
@@ -696,17 +1043,18 @@
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <span class="badge">Высокотемпературный обжиг 850 °C • Тольятти и доставка по РФ</span>
+      <span class="badge">Обжиг при 850 °C • Срок службы 30–50+ лет • Тольятти и доставка по РФ</span>
       <h1>Керамические портреты и памятные таблички на памятник</h1>
-      <p>Изготавливаем овальные, арочные и прямоугольные таблички из керамики и металлокерамики. Чёрно-белые и цветные портреты, надписи с ФИО и датами, реставрация старых фотографий.</p>
+      <p>Изготавливаем долговечные и надёжные овальные, арочные и прямоугольные таблички из керамики и металлокерамики. Керамические краски впекаются в глазурь при температуре 850 °C, благодаря чему портрет не выцветает на солнце и сохраняет чёткость десятилетиями.</p>
       <div class="hero-actions">
         <a href="#builder" class="btn btn-primary">Рассчитать в конструкторе</a>
         <a href="#works" class="btn btn-outline">Посмотреть готовые работы</a>
       </div>
       <div class="hero-facts">
+        <div class="fact"><strong>30–50+ лет</strong><span>Срок службы керамики</span></div>
         <div class="fact"><strong>от 600 ₽</strong><span>Табличка с надписью</span></div>
         <div class="fact"><strong>от 850 ₽</strong><span>Ч/Б портрет</span></div>
-        <div class="fact"><strong>Бесплатно</strong><span>Макет на согласование</span></div>
+        <div class="fact"><strong>Бесплатно</strong><span>Макет до оплаты</span></div>
       </div>
     </div>
 
@@ -735,11 +1083,96 @@
   </div>
 </section>
 
+<section id="durability" style="background: var(--surface-alt); border-bottom: 1px solid var(--border);">
+  <div class="container">
+    <div class="section-head">
+      <h2>Долговечность и надёжность керамики</h2>
+      <p>Керамическая табличка — один из самых стойких способов сохранить портрет под открытым небом. При соблюдении технологии обжига изображение служит десятилетиями без потери контраста.</p>
+    </div>
+
+    <div class="durability-grid">
+      <div class="dur-card">
+        <div class="dur-top">
+          <div class="dur-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c.5 4.5-3 6.5-3 10.5a5 5 0 0 0 10 0c0-3-2-5.5-3-7.5-.5 2-2 3-2 3s1-3.5-2-6z"/></svg>
+          </div>
+          <span class="dur-badge">Срок службы 30–50+ лет</span>
+        </div>
+        <h3>Впекание в глазурь при 850 °C</h3>
+        <p>Это не обычная печать поверх заготовки: при обжиге в муфельной печи керамические пигменты сплавляются со стекловидной глазурью в единый монолитный слой.</p>
+      </div>
+
+      <div class="dur-card">
+        <div class="dur-top">
+          <div class="dur-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <span class="dur-badge">Защита от погоды</span>
+        </div>
+        <h3>Не выгорает и не боится морозов</h3>
+        <p>Глянцевая глазурь не пропускает влагу, не выцветает под прямым ультрафиолетом и спокойно выдерживает перепады температур от −45 °C зимой до +50 °C на солнце.</p>
+      </div>
+
+      <div class="dur-card">
+        <div class="dur-top">
+          <div class="dur-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <span class="dur-badge">Бережная реставрация</span>
+        </div>
+        <h3>Восстановление старых снимков</h3>
+        <p>Работаем даже со старыми бумажными фотографиями: убираем трещины, заломы и пятна, улучшаем резкость лица и при необходимости заменяем одежду или фон.</p>
+      </div>
+    </div>
+
+    <div class="compare-table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Характеристика</th>
+            <th>Керамика (фарфор / фаянс)</th>
+            <th>Металлокерамика (эмалированный металл)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ориентировочный срок службы</strong></td>
+            <td><strong>35–50+ лет</strong> (не подвержена коррозии)</td>
+            <td><strong>20–30 лет</strong> (при целостности эмали вокруг отверстий)</td>
+          </tr>
+          <tr>
+            <td><strong>Стойкость к солнцу и влаге</strong></td>
+            <td>Максимальная, защищена толстым слоем глазури</td>
+            <td>Высокая, впечённая керамическая краска не выгорает</td>
+          </tr>
+          <tr>
+            <td><strong>Внешний вид и толщина</strong></td>
+            <td>Объёмная благородная основа (5–8 мм), глубокий глянец</td>
+            <td>Лёгкая тонкая пластина (около 1–1,5 мм)</td>
+          </tr>
+          <tr>
+            <td><strong>Рекомендуемый способ крепления</strong></td>
+            <td>Без отверстий на полиуретановый герметик или через отверстия</td>
+            <td>Через заводские отверстия на нержавеющие саморезы/дюбели</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
 <section id="works">
   <div class="container">
     <div class="section-head">
       <h2>Примеры наших работ</h2>
       <p>Реальные фотографии готовых табличек и портретов после обжига. Нажмите на фото, чтобы рассмотреть детали.</p>
+    </div>
+
+    <div class="tabs">
+      <button type="button" class="tab-btn active" onclick="filterWorks('all', this)">Все работы (6)</button>
+      <button type="button" class="tab-btn" onclick="filterWorks('bw', this)">Чёрно-белые</button>
+      <button type="button" class="tab-btn" onclick="filterWorks('color', this)">Цветные</button>
+      <button type="button" class="tab-btn" onclick="filterWorks('text', this)">Таблички с надписью</button>
     </div>
 
     <div class="works-grid" id="worksGrid"></div>
@@ -761,6 +1194,14 @@
     </div>
 
     <div class="catalog-grid" id="catalogGrid"></div>
+
+    <div class="custom-size-banner">
+      <div>
+        <strong style="font-size: 16px; display: block; margin-bottom: 4px;">Нужен другой размер?</strong>
+        <span style="font-size: 14px; color: var(--text-muted);">Также есть прямоугольные и овальные таблички других размеров — более подробно можно узнать по запросу.</span>
+      </div>
+      <button type="button" class="btn btn-outline" onclick="openOrderModal('Запрос по прямоугольным и овальным табличкам других размеров')">Уточнить по запросу</button>
+    </div>
   </div>
 </section>
 
@@ -768,13 +1209,33 @@
   <div class="container">
     <div class="section-head">
       <h2>Онлайн-конструктор таблички</h2>
-      <p>Примерьте фотографию, введите ФИО и даты, выберите оформление и узнайте точную стоимость.</p>
+      <p>Примерьте фотографию, введите ФИО и даты, выберите шрифт, оформление и фон памятника, чтобы увидеть итоговый вид и стоимость.</p>
     </div>
 
     <div class="builder-wrap">
-      <div class="preview-stage">
-        <div class="plaque-preview" id="plaquePreview">
+      <div class="preview-stage" id="previewStage">
+        <div class="stage-switcher">
+          <button type="button" class="stage-btn active" id="bgLightBtn" onclick="setStageBg('light')">На светлом фоне</button>
+          <button type="button" class="stage-btn" id="bgDarkBtn" onclick="setStageBg('dark')">На тёмном граните</button>
+        </div>
+
+        <div class="plaque-preview font-serif" id="plaquePreview">
           <div class="plaque-ornament" id="plaqueOrnament"></div>
+
+          <!-- Decorative SVG corner flourishes -->
+          <svg class="corner-flourish cf-tl" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M2 22V6a4 4 0 0 1 4-4h16M2 14c5 0 12-7 12-12M6 18c3 0 8-5 8-8"/>
+          </svg>
+          <svg class="corner-flourish cf-tr" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M2 22V6a4 4 0 0 1 4-4h16M2 14c5 0 12-7 12-12M6 18c3 0 8-5 8-8"/>
+          </svg>
+          <svg class="corner-flourish cf-bl" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M2 22V6a4 4 0 0 1 4-4h16M2 14c5 0 12-7 12-12M6 18c3 0 8-5 8-8"/>
+          </svg>
+          <svg class="corner-flourish cf-br" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M2 22V6a4 4 0 0 1 4-4h16M2 14c5 0 12-7 12-12M6 18c3 0 8-5 8-8"/>
+          </svg>
+
           <span class="hole" id="hole1" style="left: 10px; top: 50%; transform: translateY(-50%);"></span>
           <span class="hole" id="hole2" style="right: 10px; top: 50%; transform: translateY(-50%);"></span>
           <img id="previewImg" class="plaque-photo" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='240' viewBox='0 0 200 240'><rect width='200' height='240' fill='%23e8e4dc'/><circle cx='100' cy='88' r='38' fill='%23b5afa3'/><path d='M42 215c0-36 26-62 58-62s58 26 58 62' fill='%23b5afa3'/></svg>" alt="Предпросмотр портрета" />
@@ -785,17 +1246,18 @@
             <div class="plaque-epitaph" id="prevEpitaph">Помним, любим, скорбим</div>
           </div>
         </div>
-        <p style="font-size: 12px; color: var(--text-muted); margin-top: 14px; text-align: center;">Схематичный предпросмотр. Перед обжигом дизайнер подготовит точный макет.</p>
+
+        <p class="stage-caption" style="font-size: 12px; color: var(--text-muted); margin-top: 16px; text-align: center;">Схематичный предпросмотр. Перед обжигом дизайнер подготовит точный макет.</p>
       </div>
 
       <div class="controls-grid">
         <div class="field-group">
           <label>1. Форма таблички</label>
           <div class="pill-row" id="shapePills">
-            <button type="button" class="pill active" data-val="oval" onclick="setShape('oval', this)">Овал</button>
-            <button type="button" class="pill" data-val="rect-v" onclick="setShape('rect-v', this)">Прямоугольник верт.</button>
-            <button type="button" class="pill" data-val="rect-h" onclick="setShape('rect-h', this)">Прямоугольник гориз.</button>
-            <button type="button" class="pill" data-val="arch" onclick="setShape('arch', this)">Арка</button>
+            <button type="button" class="pill active" data-val="oval" onclick="setShape('oval', this)"><span class="pill-shape-ico oval"></span>Овал</button>
+            <button type="button" class="pill" data-val="rect-v" onclick="setShape('rect-v', this)"><span class="pill-shape-ico rect-v"></span>Прямоугольник верт.</button>
+            <button type="button" class="pill" data-val="rect-h" onclick="setShape('rect-h', this)"><span class="pill-shape-ico rect-h"></span>Прямоугольник гориз.</button>
+            <button type="button" class="pill" data-val="arch" onclick="setShape('arch', this)"><span class="pill-shape-ico arch"></span>Арка</button>
           </div>
         </div>
 
@@ -808,6 +1270,7 @@
               <option value="15x20">15 × 20 см</option>
               <option value="18x24">18 × 24 см</option>
               <option value="20x30">20 × 30 см</option>
+              <option value="custom">Другой размер (по запросу)</option>
             </select>
           </div>
 
@@ -840,8 +1303,17 @@
           </div>
         </div>
 
+        <div class="field-group" id="fontSelectGroup">
+          <label>6. Стиль шрифта надписи</label>
+          <select id="fontSelect" onchange="recalc()">
+            <option value="font-serif" selected>Классический с засечками</option>
+            <option value="font-sans">Строгий прямой (без засечек)</option>
+            <option value="font-italic">Каллиграфический курсив</option>
+          </select>
+        </div>
+
         <div class="field-group" id="photoUploadGroup">
-          <label>6. Загрузить фото для примерки</label>
+          <label>7. Загрузить фото для примерки</label>
           <div class="file-upload-row">
             <input type="file" id="photoFileInput" accept="image/*" onchange="previewUserPhoto(event)" />
             <button type="button" class="btn btn-outline" id="resetPhotoBtn" style="padding: 8px 12px; font-size: 13px; display: none;" onclick="resetUserPhoto()">Убрать фото</button>
@@ -849,7 +1321,7 @@
         </div>
 
         <div class="field-group" id="textInputsGroup">
-          <label>7. Текст на табличке</label>
+          <label>8. Текст на табличке</label>
           <div class="input-row" style="margin-bottom: 8px;">
             <input type="text" id="inSurname" value="ИВАНОВ" placeholder="Фамилия" oninput="updateText()" />
             <input type="text" id="inName" value="Александр Сергеевич" placeholder="Имя Отчество" oninput="updateText()" />
@@ -861,7 +1333,7 @@
         </div>
 
         <div class="field-group">
-          <label>8. Дополнительные опции</label>
+          <label>9. Дополнительные опции</label>
           <div class="checks">
             <label><input type="checkbox" id="optHoles" checked onchange="recalc()" /> Отверстия под крепёж (бесплатно)</label>
             <label id="lblRetouch"><input type="checkbox" id="optRetouch" onchange="recalc()" /> Реставрация старого фото (+300 ₽)</label>
@@ -881,7 +1353,7 @@
   </div>
 </section>
 
-<section id="steps" style="background: var(--surface-alt); border-top: 1px solid var(--border);">
+<section id="steps" style="background: var(--surface-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
   <div class="container">
     <div class="section-head">
       <h2>Как мы работаем</h2>
@@ -890,25 +1362,73 @@
 
     <div class="steps-grid">
       <div class="step-card">
-        <div class="step-num">1</div>
+        <div class="step-top">
+          <div class="step-num">1</div>
+          <svg class="step-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+        </div>
         <h3>Заявка и фото</h3>
         <p style="font-size: 14px; color: var(--text-muted); margin-top: 6px;">Отправьте фотографию, ФИО и даты через сайт, MAX, WhatsApp, Telegram или на почту.</p>
       </div>
       <div class="step-card">
-        <div class="step-num">2</div>
+        <div class="step-top">
+          <div class="step-num">2</div>
+          <svg class="step-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg>
+        </div>
         <h3>Бесплатный макет</h3>
         <p style="font-size: 14px; color: var(--text-muted); margin-top: 6px;">Дизайнер подготовит макет, при необходимости поправит свет и фон и пришлёт вам на проверку.</p>
       </div>
       <div class="step-card">
-        <div class="step-num">3</div>
+        <div class="step-top">
+          <div class="step-num">3</div>
+          <svg class="step-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c.5 4.5-3 6.5-3 10.5a5 5 0 0 0 10 0c0-3-2-5.5-3-7.5-.5 2-2 3-2 3s1-3.5-2-6z"/></svg>
+        </div>
         <h3>Обжиг при 850 °C</h3>
         <p style="font-size: 14px; color: var(--text-muted); margin-top: 6px;">После вашего согласования переносим изображение керамическими красками и обжигаем в печи.</p>
       </div>
       <div class="step-card">
-        <div class="step-num">4</div>
+        <div class="step-top">
+          <div class="step-num">4</div>
+          <svg class="step-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        </div>
         <h3>Получение заказа</h3>
         <p style="font-size: 14px; color: var(--text-muted); margin-top: 6px;">Самовывоз в Тольятти или надёжно упакованная отправка СДЭК и Почтой России по всей стране.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <h2>Частые вопросы</h2>
+      <p>Ответы на основные вопросы о сроке службы, подготовке фотографии и установке таблички на памятник.</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Сколько служит фотокерамика и не выгорит ли портрет на солнце?</summary>
+        <p>Керамическая табличка рассчитана на 30–50 и более лет службы на открытом воздухе. При обжиге в печи при температуре 850 °C керамические краски впекаются внутрь стекловидной глазури. Благодаря этому портрет не выгорает от ультрафиолета, не смывается дождями и не трескается от зимних морозов.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Как правильно закрепить табличку на гранитный или металлический памятник?</summary>
+        <p>Если выбрана табличка без отверстий, её приклеивают на чистую сухую поверхность памятника с помощью морозостойкого полиуретанового герметика или фасадных «жидких гвоздей» для камня и металла. Если табличка заказана с отверстиями, её дополнительно фиксируют саморезами с дюбелями (рекомендуем использовать нержавеющий крепёж и не перетягивать винты).</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Что делать, если фотография есть только на бумаге, а не в электронном виде?</summary>
+        <p>Если вы в Тольятти, вы можете принести бумажный снимок в мастерскую — мы сами отсканируем его в высоком разрешении и вернём оригинал. Если вы из другого города, просто сфотографируйте снимок на телефон при дневном свете у окна (без вспышки и бликов) и отправьте нам в MAX, Telegram или WhatsApp.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Когда нужно оплачивать заказ?</summary>
+        <p>Подготовка цифрового макета бесплатна. Сначала дизайнер делает макет с учётом ваших пожеланий и присылает вам на согласование. Оплата производится только после того, как вы проверили написание ФИО, дат и утвердили внешний вид портрета.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Надёжно ли доедет керамика при отправке СДЭК или Почтой России?</summary>
+        <p>Да, мы упаковываем каждое изделие в несколько слоёв воздушно-пузырьковой плёнки, плотный пенопласт и жёсткий гофрокороб, чтобы исключить удары и давление при транспортировке по России.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -918,8 +1438,9 @@
     <div class="footer-grid">
       <div>
         <h3 class="serif" style="font-size: 22px; margin-bottom: 10px;">Мастерская «Легенда»</h3>
-        <p style="font-size: 14px; color: #B8B3A8; margin-bottom: 8px;">Изготовление долговечных керамических и металлокерамических портретов и табличек на памятники.</p>
-        <p style="font-size: 13px; color: #8E897E;">г. Тольятти • Доставка СДЭК и Почтой России</p>
+        <p style="font-size: 14px; color: #B8B3A8; margin-bottom: 8px;">Изготовление долговечных керамических и металлокерамических портретов и табличек на памятники (срок службы 30–50+ лет).</p>
+        <p style="font-size: 13px; color: #8E897E; margin-bottom: 8px;">г. Тольятти • Доставка СДЭК и Почтой России</p>
+        <p style="font-size: 12.5px; color: #B8B3A8;">Сотрудничаем с ритуальными агентствами и гранитными мастерскими — оптовые условия по запросу.</p>
       </div>
       <div>
         <h4 style="margin-bottom: 10px;">Контакты для связи</h4>
@@ -934,15 +1455,23 @@
       <div>
         <h4 style="margin-bottom: 10px;">Навигация</h4>
         <p style="font-size: 14px; line-height: 2;">
+          <a href="#durability">Надёжность и материалы</a><br />
           <a href="#works">Примеры работ</a><br />
           <a href="#catalog">Размеры и цены</a><br />
-          <a href="#builder">Онлайн-конструктор</a>
+          <a href="#builder">Онлайн-конструктор</a><br />
+          <a href="#faq">Частые вопросы</a>
         </p>
       </div>
     </div>
     <p style="font-size: 12px; color: #8E897E; margin-top: 20px;">© 2026 Мастерская фотокерамики «Легенда». Все права защищены.</p>
   </div>
 </footer>
+
+<div class="mobile-sticky-bar">
+  <a href="tel:+79084062476" style="background: var(--accent); color: #fff;">Позвонить</a>
+  <button type="button" onclick="openMaxModal()" style="background: #1E5EFF; color: #fff;">MAX</button>
+  <a href="https://t.me/efimtuxv" target="_blank" rel="noopener" style="background: #229ED9; color: #fff;">Telegram</a>
+</div>
 
 <div class="modal-backdrop" id="orderModal">
   <div class="modal-box">
@@ -1024,6 +1553,7 @@
   const WORKS_CONFIG = [
     {
       id: "work1",
+      cat: "text",
       files: ["IMG-20240908-WA0004.jpg"],
       tag: "Прямоугольная табличка",
       title: "Табличка с надписью и узорной рамкой",
@@ -1033,7 +1563,8 @@
     },
     {
       id: "work2",
-      files: ["IMG-20241105-WA0001.jpg"],
+      cat: "bw",
+      files: ["IMG-20250930-WA0005.jpg"],
       tag: "Овал с портретом и ФИО",
       title: "Чёрно-белый овал с портретом и датами",
       desc: "Классический вертикальный овал с портретом, узорной рамкой и памятной надписью.",
@@ -1042,7 +1573,8 @@
     },
     {
       id: "work3",
-      files: ["IMG-20250930-WA0005.jpg"],
+      cat: "color",
+      files: ["IMG-20241105-WA0001.jpg"],
       tag: "Цветной портрет в овале",
       title: "Цветной портрет в узорной рамке",
       desc: "Естественная цветопередача после высокотемпературного обжига, отверстия под крепёж.",
@@ -1051,6 +1583,7 @@
     },
     {
       id: "work4",
+      cat: "color",
       files: ["IMG-20260815-WA0001.jpg"],
       tag: "Цветной овал (портрет)",
       title: "Цветной женский портрет на светлом фоне",
@@ -1060,6 +1593,7 @@
     },
     {
       id: "work5",
+      cat: "color",
       files: ["IMG_20261110_164736_471.jpg"],
       tag: "Арочная форма",
       title: "Арочная табличка с портретом и надписью",
@@ -1069,6 +1603,7 @@
     },
     {
       id: "work6",
+      cat: "text",
       files: ["MVIMG_20261110_164941.jpg"],
       tag: "Прямоугольная табличка",
       title: "Табличка с угловыми виньетками",
@@ -1079,12 +1614,12 @@
   ];
 
   const CATALOG_ITEMS = [
-    { cat: "rect", title: "Табличка только с надписью", meta: "ФИО и даты жизни, классическая рамка или виньетки", price: "от 600 ₽", shape: "rect-h", size: "13x18", layout: "text-only" },
-    { cat: "oval", title: "Овал 9 × 12 см", meta: "Ч/Б портрет — 850 ₽ • С надписью — 900 ₽", price: "от 850 ₽", shape: "oval", size: "9x12", layout: "portrait-text" },
-    { cat: "oval", title: "Овал 13 × 18 см (Хит)", meta: "Ч/Б портрет — 950 ₽ • С надписью — 1 000 ₽", price: "950 ₽", shape: "oval", size: "13x18", layout: "portrait-only" },
-    { cat: "oval", title: "Овал 15 × 20 см", meta: "Ч/Б или цветной портрет с надписью", price: "от 1 150 ₽", shape: "oval", size: "15x20", layout: "portrait-text" },
-    { cat: "rect", title: "Прямоугольник 13 × 18 см (портрет)", meta: "Портрет 950 ₽ • Портрет + надпись 1 000 ₽", price: "950 ₽", shape: "rect-v", size: "13x18", layout: "portrait-only" },
-    { cat: "arch", title: "Арка 15 × 20 см", meta: "Фигурная керамическая арка с портретом и ФИО", price: "от 1 250 ₽", shape: "arch", size: "15x20", layout: "portrait-text" }
+    { cat: "rect", title: "Табличка только с надписью", meta: "ФИО и даты жизни, классическая рамка или виньетки", price: "от 600 ₽", shape: "rect-h", size: "13x18", layout: "text-only", featured: false },
+    { cat: "oval", title: "Овал 9 × 12 см", meta: "Ч/Б портрет — 850 ₽ • С надписью — 900 ₽", price: "от 850 ₽", shape: "oval", size: "9x12", layout: "portrait-text", featured: false },
+    { cat: "oval", title: "Овал 13 × 18 см", meta: "Ч/Б портрет — 950 ₽ • С надписью — 1 000 ₽", price: "950 ₽", shape: "oval", size: "13x18", layout: "portrait-only", featured: true },
+    { cat: "oval", title: "Овал 15 × 20 см", meta: "Ч/Б или цветной портрет с надписью", price: "от 1 150 ₽", shape: "oval", size: "15x20", layout: "portrait-text", featured: false },
+    { cat: "rect", title: "Прямоугольник 13 × 18 см (портрет)", meta: "Портрет 950 ₽ • Портрет + надпись 1 000 ₽", price: "950 ₽", shape: "rect-v", size: "13x18", layout: "portrait-only", featured: false },
+    { cat: "arch", title: "Арка 15 × 20 см", meta: "Фигурная керамическая арка с портретом и ФИО", price: "от 1 250 ₽", shape: "arch", size: "15x20", layout: "portrait-text", featured: false }
   ];
 
   function tryNextImage(imgEl, workIdx, attemptIdx) {
@@ -1099,17 +1634,19 @@
     }
   }
 
-  function renderWorks() {
+  function renderWorks(filter = "all") {
     const grid = document.getElementById("worksGrid");
     if (!grid) return;
     grid.innerHTML = "";
     WORKS_CONFIG.forEach((w, idx) => {
+      if (filter !== "all" && w.cat !== filter) return;
       const card = document.createElement("div");
       card.className = "work-card";
       card.innerHTML = `
         <div class="work-img-wrap" onclick="openLightbox('${w.id}')">
           <img src="${w.files[0]}" alt="${w.title}" id="img_${w.id}" data-attempt="0"
                onerror="tryNextImage(this, ${idx}, parseInt(this.dataset.attempt || '0', 10))" />
+          <span class="work-zoom-hint">Увеличить</span>
           <div class="work-fallback" id="fb_${w.id}" style="display:none;">
             <strong>Образец мастерской «Легенда»</strong>
             <span style="display:block; margin-top:4px;">${w.title}</span>
@@ -1129,6 +1666,13 @@
     });
   }
 
+  function filterWorks(cat, btn) {
+    const parent = btn.parentElement;
+    parent.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderWorks(cat);
+  }
+
   function openLightbox(id) {
     const w = WORKS_CONFIG.find(item => item.id === id);
     const imgEl = document.getElementById("img_" + id);
@@ -1144,15 +1688,19 @@
     grid.innerHTML = "";
     CATALOG_ITEMS.filter(item => filter === "all" || item.cat === filter).forEach(item => {
       const div = document.createElement("div");
-      div.className = "cat-card";
+      div.className = "cat-card" + (item.featured ? " featured" : "");
       div.innerHTML = `
-        <div>
-          <h3>${item.title}</h3>
-          <p class="cat-meta" style="margin-top: 6px;">${item.meta}</p>
+        ${item.featured ? '<span class="popular-ribbon">Чаще всего заказывают</span>' : ''}
+        <div class="cat-head">
+          <span class="shape-badge-icon ${item.shape}" aria-hidden="true"></span>
+          <div>
+            <h3>${item.title}</h3>
+            <p class="cat-meta" style="margin-top: 6px;">${item.meta}</p>
+          </div>
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; padding-top:12px; border-top:1px solid var(--surface-alt);">
           <span class="cat-price">${item.price}</span>
-          <button type="button" class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="selectFromCatalog('${item.shape}', '${item.size}', '${item.layout}')">В конструктор</button>
+          <button type="button" class="btn ${item.featured ? 'btn-primary' : 'btn-outline'}" style="padding:8px 14px; font-size:13px;" onclick="selectFromCatalog('${item.shape}', '${item.size}', '${item.layout}')">В конструктор</button>
         </div>
       `;
       grid.appendChild(div);
@@ -1160,9 +1708,25 @@
   }
 
   function filterCatalog(cat, btn) {
-    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    const parent = btn.parentElement;
+    parent.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
     btn.classList.add("active");
     renderCatalog(cat);
+  }
+
+  function setStageBg(mode) {
+    const stage = document.getElementById("previewStage");
+    const lightBtn = document.getElementById("bgLightBtn");
+    const darkBtn = document.getElementById("bgDarkBtn");
+    if (mode === "dark") {
+      stage.classList.add("granite-dark");
+      darkBtn.classList.add("active");
+      lightBtn.classList.remove("active");
+    } else {
+      stage.classList.remove("granite-dark");
+      lightBtn.classList.add("active");
+      darkBtn.classList.remove("active");
+    }
   }
 
   let currentShape = "oval";
@@ -1226,6 +1790,7 @@
     const color = document.getElementById("colorSelect").value;
     const layout = document.getElementById("layoutSelect").value;
     const frame = document.getElementById("frameSelect").value;
+    const fontClass = document.getElementById("fontSelect").value;
     const holes = document.getElementById("optHoles").checked;
     const retouchEl = document.getElementById("optRetouch");
     const clothesEl = document.getElementById("optClothes");
@@ -1251,19 +1816,24 @@
     const clothes = clothesEl.checked;
 
     const preview = document.getElementById("plaquePreview");
-    preview.className = "plaque-preview";
+    preview.className = "plaque-preview " + fontClass;
     if (currentShape !== "oval") preview.classList.add(currentShape);
     if (layout === "portrait-only") preview.classList.add("photo-only");
+    if (frame === "corners" && (currentShape === "rect-v" || currentShape === "rect-h")) {
+      preview.classList.add("show-corners");
+    }
 
     const img = document.getElementById("previewImg");
     const txt = document.getElementById("plaqueTextBlock");
     const txtInputs = document.getElementById("textInputsGroup");
+    const fontSelectGroup = document.getElementById("fontSelectGroup");
     const photoUploadGroup = document.getElementById("photoUploadGroup");
 
     img.style.display = isTextOnly ? "none" : "block";
     photoUploadGroup.style.display = isTextOnly ? "none" : "block";
     txt.style.display = layout === "portrait-only" ? "none" : "block";
     txtInputs.style.display = layout === "portrait-only" ? "none" : "block";
+    fontSelectGroup.style.display = layout === "portrait-only" ? "none" : "block";
 
     if (color === "bw") img.style.filter = "grayscale(100%) contrast(1.08)";
     else img.style.filter = "none";
@@ -1273,6 +1843,11 @@
 
     document.getElementById("hole1").style.display = holes ? "block" : "none";
     document.getElementById("hole2").style.display = holes ? "block" : "none";
+
+    if (size === "custom") {
+      document.getElementById("totalPrice").textContent = "по запросу";
+      return "по запросу";
+    }
 
     const basePrices = {
       "9x12": 850,
@@ -1310,12 +1885,15 @@
     const colorNames = { "bw": "Чёрно-белое", "color": "Цветное" };
     const layoutNames = { "portrait-text": "Портрет + надпись", "portrait-only": "Только портрет", "text-only": "Только надпись" };
     const frameNames = { "none": "Без рамки", "ornate": "Узор по периметру", "corners": "Угловые виньетки" };
+    const fontNames = { "font-serif": "Классический с засечками", "font-sans": "Строгий прямой", "font-italic": "Каллиграфический курсив" };
 
-    const size = document.getElementById("sizeSelect").value;
+    const rawSize = document.getElementById("sizeSelect").value;
+    const size = rawSize === "custom" ? "другой размер (по запросу)" : rawSize + " см";
     const color = colorNames[document.getElementById("colorSelect").value];
     const layoutVal = document.getElementById("layoutSelect").value;
     const layout = layoutNames[layoutVal];
     const frame = frameNames[document.getElementById("frameSelect").value];
+    const font = fontNames[document.getElementById("fontSelect").value];
     const price = document.getElementById("totalPrice").textContent;
 
     const extras = [];
@@ -1326,11 +1904,11 @@
     let fioLine = "";
     if (layoutVal !== "portrait-only") {
       const ep = document.getElementById("inEpitaph").value.trim();
-      fioLine = "\nТекст: " + document.getElementById("inSurname").value + " " + document.getElementById("inName").value +
+      fioLine = "\nШрифт: " + font + "\nТекст: " + document.getElementById("inSurname").value + " " + document.getElementById("inName").value +
         " (" + document.getElementById("inDates").value + ")" + (ep ? " — «" + ep + "»" : "");
     }
 
-    const summary = "Форма: " + shapeNames[currentShape] + ", Размер: " + size + " см\n" +
+    const summary = "Форма: " + shapeNames[currentShape] + ", Размер: " + size + "\n" +
       "Исполнение: " + color + ", Компоновка: " + layout + ", Рамка: " + frame +
       (extras.length ? "\nОпции: " + extras.join(", ") : "") +
       fioLine + "\nРасчётная стоимость: " + price;
