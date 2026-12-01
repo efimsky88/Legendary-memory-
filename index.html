@@ -38,7 +38,6 @@
       padding: 0 20px;
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -129,15 +128,19 @@
       color: var(--text);
       cursor: pointer;
       transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
     .msg-btn:hover { border-color: var(--accent); color: var(--accent); }
     .msg-btn.max { background: #1E5EFF; color: #fff; border-color: #1E5EFF; }
-    .msg-btn.max:hover { background: #1649CC; }
+    .msg-btn.max:hover { background: #1649CC; color: #fff; }
     .msg-btn.wa { background: #229B54; color: #fff; border-color: #229B54; }
+    .msg-btn.wa:hover { background: #1B7E44; color: #fff; }
     .msg-btn.tg { background: #229ED9; color: #fff; border-color: #229ED9; }
+    .msg-btn.tg:hover { background: #1A84B8; color: #fff; }
 
-    /* Hero */
     .hero {
       padding: 56px 0 48px;
       border-bottom: 1px solid var(--border);
@@ -239,17 +242,16 @@
       padding: 12px 0;
       border-bottom: 1px solid var(--surface-alt);
       font-size: 15px;
+      gap: 12px;
     }
     .price-row:last-of-type { border-bottom: none; }
-    .price-val { font-weight: 700; color: var(--accent); font-size: 17px; }
+    .price-val { font-weight: 700; color: var(--accent); font-size: 17px; white-space: nowrap; }
 
-    /* Sections */
     section { padding: 56px 0; }
     .section-head { margin-bottom: 32px; }
     .section-head h2 { font-size: 30px; margin-bottom: 8px; }
     .section-head p { color: var(--text-muted); font-size: 16px; }
 
-    /* Works Gallery */
     .owner-bar {
       background: #FFFDF8;
       border: 1px dashed var(--accent);
@@ -347,7 +349,6 @@
       margin-top: 6px;
     }
 
-    /* Catalog */
     .tabs {
       display: flex;
       gap: 10px;
@@ -393,7 +394,6 @@
     .cat-meta { font-size: 14px; color: var(--text-muted); }
     .cat-price { font-size: 22px; font-weight: 700; color: var(--accent); }
 
-    /* Constructor */
     .builder-wrap {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -535,7 +535,6 @@
 
     .total-price { font-size: 26px; font-weight: 700; color: var(--accent); }
 
-    /* Info & Steps */
     .steps-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -562,7 +561,6 @@
       margin-bottom: 12px;
     }
 
-    /* Footer */
     footer {
       background: #1F2226;
       color: #E7E4DD;
@@ -581,7 +579,6 @@
     footer a { color: #E7E4DD; text-decoration: none; }
     footer a:hover { color: #D4B483; }
 
-    /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -615,6 +612,26 @@
       font-size: 24px;
       cursor: pointer;
       color: var(--text-muted);
+    }
+
+    .status-banner {
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      margin-bottom: 14px;
+      display: none;
+    }
+    .status-banner.success {
+      display: block;
+      background: #E9F7EF;
+      border: 1px solid #229B54;
+      color: #165B32;
+    }
+    .status-banner.error {
+      display: block;
+      background: #FDEDEC;
+      border: 1px solid #C0392B;
+      color: #78281F;
     }
 
     @media (max-width: 900px) {
@@ -651,8 +668,8 @@
     <div class="header-contacts">
       <a href="tel:+79084062476" class="phone-link">+7 (908) 406-24-76</a>
       <button type="button" class="msg-btn max" onclick="openMaxModal()">MAX</button>
-      <a href="https://wa.me/79084062476" target="_blank" class="msg-btn wa">WhatsApp</a>
-      <a href="https://t.me/+79084062476" target="_blank" class="msg-btn tg">Telegram</a>
+      <a href="https://api.whatsapp.com/send?phone=79084062476&text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%84%D0%BE%D1%82%D0%BE%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BA%D1%83%20%D0%B2%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%C2%AB%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%C2%BB" target="_blank" rel="noopener" class="msg-btn wa">WhatsApp</a>
+      <a href="https://t.me/+79084062476" target="_blank" rel="noopener" class="msg-btn tg">Telegram</a>
     </div>
   </div>
 </header>
@@ -668,8 +685,8 @@
         <a href="#works" class="btn btn-outline">Посмотреть готовые работы</a>
       </div>
       <div class="hero-facts">
-        <div class="fact"><strong>от 950 ₽</strong><span>Ч/Б керамика 13×18 см</span></div>
-        <div class="fact"><strong>от 3 дней</strong><span>Срок изготовления</span></div>
+        <div class="fact"><strong>от 650 ₽</strong><span>Табличка с надписью</span></div>
+        <div class="fact"><strong>от 950 ₽</strong><span>Ч/Б портрет 13×18 см</span></div>
         <div class="fact"><strong>Бесплатно</strong><span>Макет на согласование</span></div>
       </div>
     </div>
@@ -677,16 +694,16 @@
     <div class="hero-card">
       <h3>Популярные позиции (13×18 см)</h3>
       <div class="price-row">
+        <span>Табличка только с надписью (ФИО и даты)</span>
+        <span class="price-val">650 ₽</span>
+      </div>
+      <div class="price-row">
         <span>Чёрно-белый овал / табличка (портрет)</span>
         <span class="price-val">950 ₽</span>
       </div>
       <div class="price-row">
-        <span>Чёрно-белая керамика с надписью (ФИО и даты)</span>
+        <span>Чёрно-белая керамика с портретом и надписью</span>
         <span class="price-val">1 000 ₽</span>
-      </div>
-      <div class="price-row">
-        <span>Прямоугольная табличка с надписью и рамкой</span>
-        <span class="price-val">900 ₽</span>
       </div>
       <div class="price-row">
         <span>Цветной портрет на керамике 13×18 см</span>
@@ -708,12 +725,12 @@
 
     <div class="owner-bar" id="ownerBar">
       <div class="owner-bar-text">
-        <strong>Панель загрузки оригинальных фото</strong>
-        <span>Если снимки не подгрузились из папки, выберите все 6 файлов с устройства — они вставятся в карточки.</span>
+        <strong>Быстрое встраивание фото в сайт</strong>
+        <span>Выберите все 6 фотографий с телефона, затем нажмите «Скачать готовый index.html» и загрузите новый файл на GitHub.</span>
       </div>
       <div class="owner-bar-actions">
         <label class="btn btn-outline" style="padding: 9px 14px; font-size: 13px;">
-          Загрузить фото с устройства
+          Выбрать 6 фото с телефона
           <input type="file" accept="image/*" multiple style="display:none" onchange="handleBulkUpload(event)">
         </label>
         <button type="button" class="btn btn-primary" style="padding: 9px 14px; font-size: 13px;" onclick="exportStandaloneHtml()">Скачать готовый index.html</button>
@@ -793,7 +810,6 @@
             <label>3. Исполнение</label>
             <select id="colorSelect" onchange="recalc()">
               <option value="bw" selected>Чёрно-белое</option>
-              <option value="sepia">Сепия (коричневый тон)</option>
               <option value="color">Цветное</option>
             </select>
           </div>
@@ -805,7 +821,7 @@
             <select id="layoutSelect" onchange="recalc()">
               <option value="portrait-text" selected>Портрет + надпись (ФИО и даты)</option>
               <option value="portrait-only">Только портрет</option>
-              <option value="text-only">Только надпись (без фото)</option>
+              <option value="text-only">Только надпись (без фото) — 650 ₽</option>
             </select>
           </div>
 
@@ -902,8 +918,8 @@
         <p style="font-size: 15px; margin-bottom: 12px;">Почта: <a href="mailto:efim-t@yandex.ru">efim-t@yandex.ru</a></p>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <button type="button" class="msg-btn max" onclick="openMaxModal()">MAX (Макс)</button>
-          <a href="https://wa.me/79084062476" target="_blank" class="msg-btn wa">WhatsApp</a>
-          <a href="https://t.me/+79084062476" target="_blank" class="msg-btn tg">Telegram</a>
+          <a href="https://api.whatsapp.com/send?phone=79084062476&text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%84%D0%BE%D1%82%D0%BE%D0%BA%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%D0%BA%D1%83%20%D0%B2%20%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%C2%AB%D0%9B%D0%B5%D0%B3%D0%B5%D0%BD%D0%B4%D0%B0%C2%BB" target="_blank" rel="noopener" class="msg-btn wa">WhatsApp</a>
+          <a href="https://t.me/+79084062476" target="_blank" rel="noopener" class="msg-btn tg">Telegram</a>
         </div>
       </div>
       <div>
@@ -919,31 +935,28 @@
   </div>
 </footer>
 
-<!-- Order Modal -->
 <div class="modal-backdrop" id="orderModal">
   <div class="modal-box">
     <button type="button" class="modal-close" onclick="closeModal('orderModal')">&times;</button>
     <h3 class="serif" style="font-size: 23px; margin-bottom: 8px;">Оформление заказа</h3>
     <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">Заявка отправится напрямую на почту мастерской <strong>efim-t@yandex.ru</strong>. Мы свяжемся с вами для согласования фото и макета.</p>
 
-    <form action="https://formsubmit.co/efim-t@yandex.ru" method="POST" id="orderForm">
-      <input type="hidden" name="_subject" value="Новая заявка с сайта мастерской «Легенда»" />
-      <input type="hidden" name="_captcha" value="false" />
-      <input type="hidden" name="_template" value="table" />
+    <div id="orderStatusBanner" class="status-banner"></div>
 
+    <form id="orderForm" onsubmit="handleOrderSubmit(event)">
       <div class="field-group" style="margin-bottom: 12px;">
         <label>Ваше имя</label>
-        <input type="text" name="Имя_клиента" required placeholder="Например, Елена" />
+        <input type="text" name="Имя_клиента" id="clientName" required placeholder="Например, Елена" />
       </div>
 
       <div class="field-group" style="margin-bottom: 12px;">
         <label>Телефон для связи</label>
-        <input type="tel" name="Телефон" required placeholder="+7 (___) ___-__-__" />
+        <input type="tel" name="Телефон" id="clientPhone" required placeholder="+7 (___) ___-__-__" />
       </div>
 
       <div class="field-group" style="margin-bottom: 12px;">
         <label>Где удобнее получить макет</label>
-        <select name="Мессенджер">
+        <select name="Мессенджер" id="clientMessenger">
           <option value="MAX (Макс)">Мессенджер MAX (Макс)</option>
           <option value="WhatsApp">WhatsApp</option>
           <option value="Telegram">Telegram</option>
@@ -957,12 +970,15 @@
         <textarea name="Детали_заказа" id="orderSummaryField" rows="4" required></textarea>
       </div>
 
-      <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить заявку в мастерскую</button>
+      <button type="submit" id="orderSubmitBtn" class="btn btn-primary" style="width: 100%;">Отправить заявку в мастерскую</button>
+
+      <div style="margin-top: 12px; text-align: center;">
+        <a id="fallbackMailtoLink" href="mailto:efim-t@yandex.ru" style="font-size: 13px; color: var(--accent); text-decoration: underline;">Или открыть письмо в вашей почтовой программе</a>
+      </div>
     </form>
   </div>
 </div>
 
-<!-- Image Lightbox Modal -->
 <div class="modal-backdrop" id="lightboxModal" onclick="closeModal('lightboxModal')">
   <div class="modal-box" style="max-width: 720px; text-align: center;" onclick="event.stopPropagation()">
     <button type="button" class="modal-close" onclick="closeModal('lightboxModal')">&times;</button>
@@ -971,30 +987,23 @@
   </div>
 </div>
 
-<!-- MAX Messenger Modal -->
 <div class="modal-backdrop" id="maxModal" onclick="closeModal('maxModal')">
-  <div class="modal-box" style="max-width: 420px; text-align: center;" onclick="event.stopPropagation()">
+  <div class="modal-box" style="max-width: 430px; text-align: center;" onclick="event.stopPropagation()">
     <button type="button" class="modal-close" onclick="closeModal('maxModal')">&times;</button>
     <h3 class="serif" style="font-size: 22px; margin-bottom: 8px;">Написать в мессенджер MAX</h3>
-    <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 16px;">Найдите нас в мессенджере MAX по номеру телефона:</p>
+    <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 14px;">Откройте приложение MAX или веб-версию, нажмите <strong>«Контакты» → «+» → «Найти по номеру»</strong> и введите:</p>
     <div style="background: var(--surface-alt); padding: 14px; border-radius: 10px; font-size: 20px; font-weight: 700; margin-bottom: 16px;">
       +7 (908) 406-24-76
     </div>
     <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
       <button type="button" class="btn btn-outline" onclick="copyPhone()">Скопировать номер</button>
-      <a href="https://max.ru" target="_blank" class="btn btn-primary" style="background:#1E5EFF;">Открыть MAX</a>
+      <a href="https://web.max.ru" target="_blank" rel="noopener" class="btn btn-primary" style="background:#1E5EFF;">Открыть MAX (web.max.ru)</a>
     </div>
-    <p id="copyNotice" style="font-size: 13px; color: #229B54; margin-top: 10px; display: none;">Номер скопирован в буфер обмена</p>
+    <p id="copyNotice" style="font-size: 13px; color: #229B54; margin-top: 10px; display: none;">Номер +79084062476 скопирован в буфер обмена</p>
   </div>
 </div>
 
 <script>
-  /* ========================================================================
-     НАСТРОЙКА ОБРАЗЦОВ РАБОТ (WORKS_CONFIG)
-     Чтобы добавить новую работу в будущем:
-     1. Положите новый файл фото (например, work7.jpg) в папку с index.html.
-     2. Скопируйте один блок { ... } ниже и впишите название, описание и имя файла.
-     ======================================================================== */
   const WORKS_CONFIG = [
     {
       id: "work1",
@@ -1002,7 +1011,7 @@
       tag: "Прямоугольная табличка",
       title: "Табличка с надписью и узорной рамкой",
       desc: "Чёрно-белая керамика с чётким контрастным шрифтом и декоративным обрамлением по периметру.",
-      price: "1 000 ₽",
+      price: "650 ₽",
       preset: { shape: "rect-h", size: "13x18", color: "bw", layout: "text-only", frame: "ornate" }
     },
     {
@@ -1047,27 +1056,28 @@
       tag: "Прямоугольная табличка",
       title: "Табличка с угловыми виньетками",
       desc: "Строгая рамка с декоративными уголками и крупной читаемой надписью.",
-      price: "900 ₽",
+      price: "650 ₽",
       preset: { shape: "rect-h", size: "13x18", color: "bw", layout: "text-only", frame: "corners" }
     }
   ];
 
   const CATALOG_ITEMS = [
-    { cat: "oval", title: "Овал 9 × 12 см", meta: "Ч/Б портрет — 850 ₽ • С надписью — 900 ₽", price: "от 850 ₽", shape: "oval", size: "9x12" },
-    { cat: "oval", title: "Овал 13 × 18 см (Хит)", meta: "Ч/Б портрет — 950 ₽ • С надписью — 1 000 ₽", price: "950 ₽", shape: "oval", size: "13x18" },
-    { cat: "oval", title: "Овал 15 × 20 см", meta: "Ч/Б или цветной портрет с надписью", price: "от 1 150 ₽", shape: "oval", size: "15x20" },
-    { cat: "rect", title: "Прямоугольник 13 × 18 см", meta: "Портрет или табличка с надписью и рамкой", price: "от 900 ₽", shape: "rect-h", size: "13x18" },
-    { cat: "rect", title: "Прямоугольник 18 × 24 см", meta: "Крупный портрет + ФИО и эпитафия", price: "от 1 400 ₽", shape: "rect-v", size: "18x24" },
-    { cat: "arch", title: "Арка 15 × 20 см", meta: "Фигурная керамическая арка с портретом и ФИО", price: "от 1 250 ₽", shape: "arch", size: "15x20" }
+    { cat: "rect", title: "Табличка только с надписью", meta: "ФИО и даты жизни, классическая рамка или виньетки", price: "650 ₽", shape: "rect-h", size: "13x18", layout: "text-only" },
+    { cat: "oval", title: "Овал 9 × 12 см", meta: "Ч/Б портрет — 850 ₽ • С надписью — 900 ₽", price: "от 850 ₽", shape: "oval", size: "9x12", layout: "portrait-text" },
+    { cat: "oval", title: "Овал 13 × 18 см (Хит)", meta: "Ч/Б портрет — 950 ₽ • С надписью — 1 000 ₽", price: "950 ₽", shape: "oval", size: "13x18", layout: "portrait-only" },
+    { cat: "oval", title: "Овал 15 × 20 см", meta: "Ч/Б или цветной портрет с надписью", price: "от 1 150 ₽", shape: "oval", size: "15x20", layout: "portrait-text" },
+    { cat: "rect", title: "Прямоугольник 13 × 18 см (портрет)", meta: "Портрет 950 ₽ • Портрет + надпись 1 000 ₽", price: "950 ₽", shape: "rect-v", size: "13x18", layout: "portrait-only" },
+    { cat: "arch", title: "Арка 15 × 20 см", meta: "Фигурная керамическая арка с портретом и ФИО", price: "от 1 250 ₽", shape: "arch", size: "15x20", layout: "portrait-text" }
   ];
 
   let customImages = {};
   try {
-    customImages = JSON.parse(localStorage.getItem("legenda_works_v1") || "{}");
+    customImages = JSON.parse(localStorage.getItem("legenda_works_v2") || "{}");
   } catch (e) {}
 
   function renderWorks() {
     const grid = document.getElementById("worksGrid");
+    if (!grid) return;
     grid.innerHTML = "";
     WORKS_CONFIG.forEach((w, idx) => {
       const src = customImages[w.id] || w.file;
@@ -1078,10 +1088,10 @@
           <img src="${src}" alt="${w.title}" id="img_${w.id}"
                onerror="this.style.display='none'; document.getElementById('ph_${w.id}').style.display='block';" />
           <div class="work-placeholder" id="ph_${w.id}" style="display:none;" onclick="event.stopPropagation()">
-            <strong>Фото не найдено в папке</strong>
+            <strong>Ожидается файл в репозитории:</strong>
             <code>${w.file}</code>
             <label class="btn btn-outline" style="padding: 6px 12px; font-size: 12px;">
-              Выбрать файл фото
+              Загрузить фото с телефона
               <input type="file" accept="image/*" style="display:none" onchange="uploadSingleWork(event, '${w.id}')" />
             </label>
           </div>
@@ -1100,16 +1110,38 @@
     });
   }
 
+  function resizeAndEncodeImage(file, callback) {
+    const reader = new FileReader();
+    reader.onload = function(ev) {
+      const img = new Image();
+      img.onload = function() {
+        const maxSide = 900;
+        let w = img.width;
+        let h = img.height;
+        if (w > maxSide || h > maxSide) {
+          if (w > h) { h = Math.round(h * maxSide / w); w = maxSide; }
+          else { w = Math.round(w * maxSide / h); h = maxSide; }
+        }
+        const canvas = document.createElement("canvas");
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext("2d");
+        ctx.drawImage(img, 0, 0, w, h);
+        callback(canvas.toDataURL("image/jpeg", 0.85));
+      };
+      img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
   function uploadSingleWork(e, id) {
     const file = e.target.files[0];
     if (!file) return;
-    const reader = new FileReader();
-    reader.onload = function(ev) {
-      customImages[id] = ev.target.result;
-      try { localStorage.setItem("legenda_works_v1", JSON.stringify(customImages)); } catch (err) {}
+    resizeAndEncodeImage(file, function(dataUrl) {
+      customImages[id] = dataUrl;
+      try { localStorage.setItem("legenda_works_v2", JSON.stringify(customImages)); } catch (err) {}
       renderWorks();
-    };
-    reader.readAsDataURL(file);
+    });
   }
 
   function handleBulkUpload(e) {
@@ -1118,13 +1150,11 @@
     files.forEach((file, i) => {
       const match = WORKS_CONFIG.find(w => w.file.toLowerCase() === file.name.toLowerCase()) || WORKS_CONFIG[i];
       if (!match) return;
-      const reader = new FileReader();
-      reader.onload = function(ev) {
-        customImages[match.id] = ev.target.result;
-        try { localStorage.setItem("legenda_works_v1", JSON.stringify(customImages)); } catch (err) {}
+      resizeAndEncodeImage(file, function(dataUrl) {
+        customImages[match.id] = dataUrl;
+        try { localStorage.setItem("legenda_works_v2", JSON.stringify(customImages)); } catch (err) {}
         renderWorks();
-      };
-      reader.readAsDataURL(file);
+      });
     });
   }
 
@@ -1141,11 +1171,11 @@
       }));
       lastScript.textContent = lastScript.textContent.replace(
         /const WORKS_CONFIG = \[[\s\S]*?\];/,
-        "const WORKS_CONFIG = " + JSON.stringify(updatedWorks, null, 2) + ";"
+        "const WORKS_CONFIG = " + JSON.stringify(updatedWorks) + ";"
       );
     }
-    const blob = new Blob(["<!DOCTYPE html>
-" + clone.outerHTML], { type: "text/html;charset=utf-8" });
+    const doctype = "<!DOCTYPE html>" + String.fromCharCode(10);
+    const blob = new Blob([doctype + clone.outerHTML], { type: "text/html;charset=utf-8" });
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "index.html";
@@ -1163,6 +1193,7 @@
 
   function renderCatalog(filter = "all") {
     const grid = document.getElementById("catalogGrid");
+    if (!grid) return;
     grid.innerHTML = "";
     CATALOG_ITEMS.filter(item => filter === "all" || item.cat === filter).forEach(item => {
       const div = document.createElement("div");
@@ -1174,7 +1205,7 @@
         </div>
         <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; padding-top:12px; border-top:1px solid var(--surface-alt);">
           <span class="cat-price">${item.price}</span>
-          <button type="button" class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="selectFromCatalog('${item.shape}', '${item.size}')">В конструктор</button>
+          <button type="button" class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="selectFromCatalog('${item.shape}', '${item.size}', '${item.layout}')">В конструктор</button>
         </div>
       `;
       grid.appendChild(div);
@@ -1200,9 +1231,10 @@
     recalc();
   }
 
-  function selectFromCatalog(shape, size) {
+  function selectFromCatalog(shape, size, layout) {
     setShape(shape);
     document.getElementById("sizeSelect").value = size;
+    if (layout) document.getElementById("layoutSelect").value = layout;
     recalc();
     document.getElementById("builder").scrollIntoView({ behavior: "smooth" });
   }
@@ -1256,7 +1288,6 @@
     txtInputs.style.display = layout === "portrait-only" ? "none" : "block";
 
     if (color === "bw") img.style.filter = "grayscale(100%) contrast(1.08)";
-    else if (color === "sepia") img.style.filter = "sepia(85%) contrast(1.05)";
     else img.style.filter = "none";
 
     const orn = document.getElementById("plaqueOrnament");
@@ -1274,13 +1305,23 @@
     };
 
     let price = basePrices[size] || 950;
-    if (layout === "portrait-text") price += 50; // 13x18 Ч/Б 950 ₽ -> с надписью 1000 ₽
-    if (layout === "text-only" && size === "13x18") price = 900;
-    if (color === "sepia") price += 150;
-    if (color === "color") price += 400;
-    if (currentShape === "arch") price += 100;
-    if (retouch) price += 300;
-    if (clothes) price += 250;
+
+    if (layout === "text-only") {
+      const textOnlyPrices = {
+        "9x12": 600,
+        "13x18": 650,
+        "15x20": 750,
+        "18x24": 900,
+        "20x30": 1100
+      };
+      price = textOnlyPrices[size] || 650;
+    } else {
+      if (layout === "portrait-text") price += 50;
+      if (color === "color") price += 400;
+      if (currentShape === "arch") price += 100;
+      if (retouch) price += 300;
+      if (clothes) price += 250;
+    }
 
     document.getElementById("totalPrice").textContent = price.toLocaleString("ru-RU") + " ₽";
     return price;
@@ -1288,24 +1329,83 @@
 
   function submitBuilderOrder() {
     const shapeNames = { "oval": "Овал", "rect-v": "Прямоугольник вертикальный", "rect-h": "Прямоугольник горизонтальный", "arch": "Арка" };
-    const colorNames = { "bw": "Чёрно-белое", "sepia": "Сепия", "color": "Цветное" };
+    const colorNames = { "bw": "Чёрно-белое", "color": "Цветное" };
     const layoutNames = { "portrait-text": "Портрет + надпись", "portrait-only": "Только портрет", "text-only": "Только надпись" };
     const size = document.getElementById("sizeSelect").value;
     const color = colorNames[document.getElementById("colorSelect").value];
     const layout = layoutNames[document.getElementById("layoutSelect").value];
     const price = document.getElementById("totalPrice").textContent;
-    const fio = `${document.getElementById("inSurname").value} ${document.getElementById("inName").value} (${document.getElementById("inDates").value})`;
+    const fio = document.getElementById("inSurname").value + " " + document.getElementById("inName").value + " (" + document.getElementById("inDates").value + ")";
 
-    const summary = `Форма: ${shapeNames[currentShape]}, Размер: ${size} см
-Исполнение: ${color}, Компоновка: ${layout}
-Текст: ${fio}
-Расчётная стоимость: ${price}`;
+    const summary = "Форма: " + shapeNames[currentShape] + ", Размер: " + size + " см" + String.fromCharCode(10) +
+      "Исполнение: " + color + ", Компоновка: " + layout + String.fromCharCode(10) +
+      "Текст: " + fio + String.fromCharCode(10) +
+      "Расчётная стоимость: " + price;
     openOrderModal(summary);
   }
 
   function openOrderModal(summary) {
+    const banner = document.getElementById("orderStatusBanner");
+    banner.className = "status-banner";
+    banner.textContent = "";
     document.getElementById("orderSummaryField").value = summary;
+    updateMailtoFallback();
     document.getElementById("orderModal").classList.add("open");
+  }
+
+  function updateMailtoFallback() {
+    const summary = document.getElementById("orderSummaryField").value;
+    const subject = encodeURIComponent("Заказ фотокерамики — мастерская «Легенда»");
+    const body = encodeURIComponent(summary);
+    document.getElementById("fallbackMailtoLink").href = "mailto:efim-t@yandex.ru?subject=" + subject + "&body=" + body;
+  }
+
+  function handleOrderSubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById("orderSubmitBtn");
+    const banner = document.getElementById("orderStatusBanner");
+    const nameVal = document.getElementById("clientName").value.trim();
+    const phoneVal = document.getElementById("clientPhone").value.trim();
+    const msgVal = document.getElementById("clientMessenger").value;
+    const detailsVal = document.getElementById("orderSummaryField").value;
+
+    btn.disabled = true;
+    btn.textContent = "Отправка заявки...";
+    banner.className = "status-banner";
+
+    fetch("https://formsubmit.co/ajax/efim-t@yandex.ru", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "Accept": "application/json"
+      },
+      body: JSON.stringify({
+        _subject: "Новая заявка с сайта мастерской «Легенда»",
+        _template: "table",
+        Имя_клиента: nameVal,
+        Телефон: phoneVal,
+        Мессенджер: msgVal,
+        Детали_заказа: detailsVal
+      })
+    })
+    .then(function(res) { return res.json(); })
+    .then(function(data) {
+      btn.disabled = false;
+      btn.textContent = "Отправить заявку в мастерскую";
+      if (data.success === "true" || data.success === true) {
+        banner.className = "status-banner success";
+        banner.innerHTML = "<strong>Заявка успешно отправлена на efim-t@yandex.ru!</strong><br>Мы свяжемся с вами в ближайшее время. Если это первая заявка после публикации сайта, проверьте почту efim-t@yandex.ru и нажмите в письме от FormSubmit кнопку <em>Activate Form</em>.";
+      } else {
+        banner.className = "status-banner error";
+        banner.innerHTML = "Не удалось отправить автоматически (" + (data.message || "ошибка сервиса") + "). Нажмите на ссылку ниже, чтобы отправить заказ через вашу почту, или напишите нам в мессенджер.";
+      }
+    })
+    .catch(function() {
+      btn.disabled = false;
+      btn.textContent = "Отправить заявку в мастерскую";
+      banner.className = "status-banner error";
+      banner.innerHTML = "Ошибка соединения при отправке. Нажмите на ссылку ниже, чтобы отправить заказ через почтовую программу, или свяжитесь по телефону +7 (908) 406-24-76.";
+    });
   }
 
   function openMaxModal() {
@@ -1323,9 +1423,11 @@
     });
   }
 
-  renderWorks();
-  renderCatalog();
-  recalc();
+  document.addEventListener("DOMContentLoaded", function() {
+    renderWorks();
+    renderCatalog();
+    recalc();
+  });
 </script>
 </body>
 </html>
