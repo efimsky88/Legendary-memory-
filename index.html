@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Мастерская фотокерамики «Легенда» — мемориальные таблички и портреты на памятник в Тольятти и по России</title>
-  <meta name="description" content="Изготовление долговечных керамических и металлокерамических портретов и табличек на памятник в Тольятти с доставкой по России. Высокотемпературный обжиг 850 °C, срок службы 30–50+ лет, бесплатный макет до оплаты." />
+  <title>Мастерская фотокерамики «Легенда» — мемориальные таблички, портреты, адресные таблички и изображения на керамике</title>
+  <meta name="description" content="Изготовление долговечных керамических и металлокерамических портретов, мемориальных табличек, номеров для домов, цитат, любых надписей и изображений с обжигом 850 °C. Тольятти и доставка по РФ." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Мастерская фотокерамики «Легенда» — портреты и таблички на памятник" />
-  <meta property="og:description" content="Долговечная фотокерамика со сроком службы более 30–50 лет (обжиг 850 °C). Овалы, прямоугольники и арки. Бесплатный макет до оплаты. Тольятти и доставка по РФ." />
+  <meta property="og:title" content="Мастерская фотокерамики «Легенда» — портреты, таблички на памятник и для дома" />
+  <meta property="og:description" content="Долговечная фотокерамика со сроком службы 30–50+ лет (обжиг 850 °C): портреты, мемориальные таблички, номера для домов, цитаты, любые надписи и изображения. Тольятти и доставка по РФ." />
   <meta property="og:image" content="https://efimsky88.github.io/Legendary-memory-/IMG-20250930-WA0005.jpg" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Мастерская фотокерамики «Легенда»",
-    "description": "Изготовление долговечных керамических и металлокерамических портретов и табличек на памятники методом высокотемпературного обжига 850 °C.",
+    "description": "Изготовление долговечных керамических и металлокерамических портретов, мемориальных табличек, номеров для домов, цитат, любых надписей и изображений методом высокотемпературного обжига 850 °C.",
     "telephone": "+7-908-406-24-76",
     "email": "efim-t@yandex.ru",
     "address": {
@@ -273,7 +273,30 @@
     section { padding: 56px 0; }
     .section-head { margin-bottom: 32px; }
     .section-head h2 { font-size: 30px; margin-bottom: 8px; }
-    .section-head p { color: var(--text-muted); font-size: 16px; max-width: 780px; }
+    .section-head p { color: var(--text-muted); font-size: 16px; max-width: 820px; }
+
+    /* Extra applications banner & cards */
+    .directions-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .dir-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .dir-card h3 { font-size: 18px; margin-bottom: 6px; }
+    .dir-card p { font-size: 14px; color: var(--text-muted); flex: 1; }
 
     /* Durability & Materials */
     .durability-grid {
@@ -996,6 +1019,10 @@
       line-height: 1.4;
     }
 
+    @media (max-width: 1024px) {
+      .directions-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
     @media (max-width: 900px) {
       .hero-grid, .builder-wrap, .footer-grid, .durability-grid { grid-template-columns: 1fr; }
       .works-grid, .catalog-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1004,7 +1031,7 @@
     }
 
     @media (max-width: 600px) {
-      .works-grid, .catalog-grid, .steps-grid, .input-row, .checks { grid-template-columns: 1fr; }
+      .works-grid, .catalog-grid, .steps-grid, .input-row, .checks, .directions-grid { grid-template-columns: 1fr; }
       .hero h1 { font-size: 29px; }
       .mobile-sticky-bar { display: flex; }
       footer { padding-bottom: 84px; }
@@ -1019,12 +1046,13 @@
       <div class="brand-mark">Л</div>
       <div>
         <span class="brand-title serif">Легенда</span>
-        <span class="brand-sub">Мастерская мемориальной фотокерамики</span>
+        <span class="brand-sub">Мастерская фотокерамики</span>
       </div>
     </a>
 
     <nav>
       <a href="#durability">Надёжность</a>
+      <a href="#directions">Направления</a>
       <a href="#works">Примеры работ</a>
       <a href="#catalog">Размеры и цены</a>
       <a href="#builder">Конструктор</a>
@@ -1044,16 +1072,16 @@
   <div class="container hero-grid">
     <div>
       <span class="badge">Обжиг при 850 °C • Срок службы 30–50+ лет • Тольятти и доставка по РФ</span>
-      <h1>Керамические портреты и памятные таблички на памятник</h1>
-      <p>Изготавливаем долговечные и надёжные овальные, арочные и прямоугольные таблички из керамики и металлокерамики. Керамические краски впекаются в глазурь при температуре 850 °C, благодаря чему портрет не выцветает на солнце и сохраняет чёткость десятилетиями.</p>
+      <h1>Керамические портреты, таблички на памятник и номера для домов</h1>
+      <p>Изготавливаем долговечные таблички из керамики и металлокерамики: мемориальные портреты и надписи, таблички с номерами для домов и улиц, цитаты, любые надписи и произвольные изображения. Керамические краски впекаются в глазурь при 850 °C, не выцветают на солнце и не боятся непогоды.</p>
       <div class="hero-actions">
         <a href="#builder" class="btn btn-primary">Рассчитать в конструкторе</a>
-        <a href="#works" class="btn btn-outline">Посмотреть готовые работы</a>
+        <a href="#directions" class="btn btn-outline">Все виды табличек</a>
       </div>
       <div class="hero-facts">
         <div class="fact"><strong>30–50+ лет</strong><span>Срок службы керамики</span></div>
         <div class="fact"><strong>от 600 ₽</strong><span>Табличка с надписью</span></div>
-        <div class="fact"><strong>от 850 ₽</strong><span>Ч/Б портрет</span></div>
+        <div class="fact"><strong>Любые сюжеты</strong><span>Дома, цитаты, фото</span></div>
         <div class="fact"><strong>Бесплатно</strong><span>Макет до оплаты</span></div>
       </div>
     </div>
@@ -1061,19 +1089,19 @@
     <div class="hero-card">
       <h3>Популярные позиции (13×18 см)</h3>
       <div class="price-row">
-        <span>Табличка только с надписью (ФИО и даты)</span>
+        <span>Табличка с надписью / номером дома / цитатой</span>
         <span class="price-val">650 ₽</span>
       </div>
       <div class="price-row">
-        <span>Чёрно-белый овал / табличка (портрет)</span>
+        <span>Чёрно-белый овал / табличка (портрет или рисунок)</span>
         <span class="price-val">950 ₽</span>
       </div>
       <div class="price-row">
-        <span>Чёрно-белая керамика с портретом и надписью</span>
+        <span>Чёрно-белая керамика с изображением и текстом</span>
         <span class="price-val">1 000 ₽</span>
       </div>
       <div class="price-row">
-        <span>Цветной портрет на керамике 13×18 см</span>
+        <span>Цветное изображение или портрет 13×18 см</span>
         <span class="price-val">1 350 ₽</span>
       </div>
       <div style="margin-top: 18px;">
@@ -1083,11 +1111,58 @@
   </div>
 </section>
 
-<section id="durability" style="background: var(--surface-alt); border-bottom: 1px solid var(--border);">
+<section id="directions">
+  <div class="container">
+    <div class="section-head">
+      <h2>Что ещё мы изготавливаем на керамике</h2>
+      <p>Помимо мемориальных портретов и табличек на памятники, мы переносим методом высокотемпературного обжига 850 °C адресные номера для домов, любые цитаты, произвольные надписи и практически любые изображения — от иллюстраций и эмблем до памятных снимков.</p>
+    </div>
+
+    <div class="directions-grid">
+      <div class="dir-card">
+        <div>
+          <span class="work-tag">Для частных домов и дач</span>
+          <h3 style="margin-top: 6px;">Номера для домов</h3>
+          <p>Долговечные адресные таблички с номером дома и названием улицы. Не выгорают на солнце, не ржавеют и чётко читаются в любую погоду.</p>
+        </div>
+        <button type="button" class="btn btn-outline" style="padding: 8px 12px; font-size: 13px;" onclick="presetHouseNumber()">Подобрать в конструкторе</button>
+      </div>
+
+      <div class="dir-card">
+        <div>
+          <span class="work-tag">Любые изображения</span>
+          <h3 style="margin-top: 6px;">Любое изображение</h3>
+          <p>Переносим на керамику практически любое изображение: фотографии, рисунки, орнаменты, символы, пейзажи и графику в ч/б или цвете.</p>
+        </div>
+        <button type="button" class="btn btn-outline" style="padding: 8px 12px; font-size: 13px;" onclick="presetCustomImage()">Подобрать в конструкторе</button>
+      </div>
+
+      <div class="dir-card">
+        <div>
+          <span class="work-tag">Памятные и вдохновляющие строки</span>
+          <h3 style="margin-top: 6px;">Цитаты на табличках</h3>
+          <p>Изготовим табличку с любимой цитатой, строками из книги или памятным изречением с подбором читаемого шрифта и рамки.</p>
+        </div>
+        <button type="button" class="btn btn-outline" style="padding: 8px 12px; font-size: 13px;" onclick="presetQuote()">Подобрать в конструкторе</button>
+      </div>
+
+      <div class="dir-card">
+        <div>
+          <span class="work-tag">Индивидуальный текст</span>
+          <h3 style="margin-top: 6px;">Любые другие надписи</h3>
+          <p>Нанесём любые надписи по вашему тексту: ФИО и даты, посвящения, названия, указатели или памятные подписи на выбор.</p>
+        </div>
+        <button type="button" class="btn btn-outline" style="padding: 8px 12px; font-size: 13px;" onclick="presetAnyText()">Подобрать в конструкторе</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="durability" style="background: var(--surface-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
   <div class="container">
     <div class="section-head">
       <h2>Долговечность и надёжность керамики</h2>
-      <p>Керамическая табличка — один из самых стойких способов сохранить портрет под открытым небом. При соблюдении технологии обжига изображение служит десятилетиями без потери контраста.</p>
+      <p>Керамическая табличка — один из самых стойких способов сохранить портрет, цитату, номер дома или любое изображение под открытым небом. При соблюдении технологии обжига изображение служит десятилетиями без потери контраста.</p>
     </div>
 
     <div class="durability-grid">
@@ -1120,8 +1195,8 @@
           </div>
           <span class="dur-badge">Бережная реставрация</span>
         </div>
-        <h3>Восстановление старых снимков</h3>
-        <p>Работаем даже со старыми бумажными фотографиями: убираем трещины, заломы и пятна, улучшаем резкость лица и при необходимости заменяем одежду или фон.</p>
+        <h3>Подготовка любых фото и макетов</h3>
+        <p>Работаем со старыми фотографиями и любыми исходными картинками: убираем дефекты, улучшаем чёткость, помогаем скомпоновать текст, цитату или номер дома.</p>
       </div>
     </div>
 
@@ -1183,7 +1258,7 @@
   <div class="container">
     <div class="section-head">
       <h2>Размеры и стоимость</h2>
-      <p>Выберите подходящий формат — он сразу загрузится в конструктор для примерки вашего фото.</p>
+      <p>Подходит для портретов, мемориальных табличек, номеров для домов, цитат, любых надписей и изображений. Выберите формат — он откроется в конструкторе.</p>
     </div>
 
     <div class="tabs">
@@ -1197,10 +1272,10 @@
 
     <div class="custom-size-banner">
       <div>
-        <strong style="font-size: 16px; display: block; margin-bottom: 4px;">Нужен другой размер?</strong>
-        <span style="font-size: 14px; color: var(--text-muted);">Также есть прямоугольные и овальные таблички других размеров — более подробно можно узнать по запросу.</span>
+        <strong style="font-size: 16px; display: block; margin-bottom: 4px;">Нужен другой размер, номер дома, цитата или любое изображение?</strong>
+        <span style="font-size: 14px; color: var(--text-muted);">Также изготавливаем прямоугольные и овальные таблички других размеров под номера домов, цитаты, любые надписи и изображения — уточняйте по запросу.</span>
       </div>
-      <button type="button" class="btn btn-outline" onclick="openOrderModal('Запрос по прямоугольным и овальным табличкам других размеров')">Уточнить по запросу</button>
+      <button type="button" class="btn btn-outline" onclick="openOrderModal('Запрос на табличку (номер дома / цитата / надпись / изображение / другой размер)')">Уточнить по запросу</button>
     </div>
   </div>
 </section>
@@ -1209,7 +1284,7 @@
   <div class="container">
     <div class="section-head">
       <h2>Онлайн-конструктор таблички</h2>
-      <p>Примерьте фотографию, введите ФИО и даты, выберите шрифт, оформление и фон памятника, чтобы увидеть итоговый вид и стоимость.</p>
+      <p>Примерьте любое изображение или фото, введите номер дома, цитату, ФИО или другую надпись, выберите шрифт, рамку и фон, чтобы оценить вид и стоимость.</p>
     </div>
 
     <div class="builder-wrap">
@@ -1238,7 +1313,7 @@
 
           <span class="hole" id="hole1" style="left: 10px; top: 50%; transform: translateY(-50%);"></span>
           <span class="hole" id="hole2" style="right: 10px; top: 50%; transform: translateY(-50%);"></span>
-          <img id="previewImg" class="plaque-photo" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='240' viewBox='0 0 200 240'><rect width='200' height='240' fill='%23e8e4dc'/><circle cx='100' cy='88' r='38' fill='%23b5afa3'/><path d='M42 215c0-36 26-62 58-62s58 26 58 62' fill='%23b5afa3'/></svg>" alt="Предпросмотр портрета" />
+          <img id="previewImg" class="plaque-photo" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='240' viewBox='0 0 200 240'><rect width='200' height='240' fill='%23e8e4dc'/><circle cx='100' cy='88' r='38' fill='%23b5afa3'/><path d='M42 215c0-36 26-62 58-62s58 26 58 62' fill='%23b5afa3'/></svg>" alt="Предпросмотр изображения" />
           <div class="plaque-text" id="plaqueTextBlock">
             <div class="plaque-surname" id="prevSurname">ИВАНОВ</div>
             <div class="plaque-name" id="prevName">Александр Сергеевич</div>
@@ -1287,9 +1362,9 @@
           <div class="field-group">
             <label>4. Компоновка</label>
             <select id="layoutSelect" onchange="recalc()">
-              <option value="portrait-text" selected>Портрет + надпись (ФИО и даты)</option>
-              <option value="portrait-only">Только портрет</option>
-              <option value="text-only">Только надпись (без фото) — от 600 ₽</option>
+              <option value="portrait-text" selected>Изображение / фото + надпись</option>
+              <option value="portrait-only">Только изображение / фото</option>
+              <option value="text-only">Только надпись / номер дома / цитата — от 600 ₽</option>
             </select>
           </div>
 
@@ -1313,7 +1388,7 @@
         </div>
 
         <div class="field-group" id="photoUploadGroup">
-          <label>7. Загрузить фото для примерки</label>
+          <label>7. Загрузить любое изображение или фото для примерки</label>
           <div class="file-upload-row">
             <input type="file" id="photoFileInput" accept="image/*" onchange="previewUserPhoto(event)" />
             <button type="button" class="btn btn-outline" id="resetPhotoBtn" style="padding: 8px 12px; font-size: 13px; display: none;" onclick="resetUserPhoto()">Убрать фото</button>
@@ -1321,14 +1396,14 @@
         </div>
 
         <div class="field-group" id="textInputsGroup">
-          <label>8. Текст на табличке</label>
+          <label>8. Текст на табличке (номер дома, цитата, ФИО или любая надпись)</label>
           <div class="input-row" style="margin-bottom: 8px;">
-            <input type="text" id="inSurname" value="ИВАНОВ" placeholder="Фамилия" oninput="updateText()" />
-            <input type="text" id="inName" value="Александр Сергеевич" placeholder="Имя Отчество" oninput="updateText()" />
+            <input type="text" id="inSurname" value="ИВАНОВ" placeholder="Заголовок / номер дома / фамилия" oninput="updateText()" />
+            <input type="text" id="inName" value="Александр Сергеевич" placeholder="Улица / подпись / имя отчество" oninput="updateText()" />
           </div>
           <div class="input-row">
-            <input type="text" id="inDates" value="12.04.1950 — 18.09.2024" placeholder="Даты жизни" oninput="updateText()" />
-            <input type="text" id="inEpitaph" value="Помним, любим, скорбим" placeholder="Памятная строка (необязательно)" oninput="updateText()" />
+            <input type="text" id="inDates" value="12.04.1950 — 18.09.2024" placeholder="Даты или дополнительная строка" oninput="updateText()" />
+            <input type="text" id="inEpitaph" value="Помним, любим, скорбим" placeholder="Цитата или любая другая надпись" oninput="updateText()" />
           </div>
         </div>
 
@@ -1336,7 +1411,7 @@
           <label>9. Дополнительные опции</label>
           <div class="checks">
             <label><input type="checkbox" id="optHoles" checked onchange="recalc()" /> Отверстия под крепёж (бесплатно)</label>
-            <label id="lblRetouch"><input type="checkbox" id="optRetouch" onchange="recalc()" /> Реставрация старого фото (+300 ₽)</label>
+            <label id="lblRetouch"><input type="checkbox" id="optRetouch" onchange="recalc()" /> Реставрация / доработка изображения (+300 ₽)</label>
             <label id="lblClothes"><input type="checkbox" id="optClothes" onchange="recalc()" /> Замена одежды / фона (+250 ₽)</label>
           </div>
         </div>
@@ -1366,8 +1441,8 @@
           <div class="step-num">1</div>
           <svg class="step-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
         </div>
-        <h3>Заявка и фото</h3>
-        <p style="font-size: 14px; color: var(--text-muted); margin-top: 6px;">Отправьте фотографию, ФИО и даты через сайт, MAX, WhatsApp, Telegram или на почту.</p>
+        <h3>Заявка, фото или текст</h3>
+        <p style="font-size: 14px; color: var(--text-muted); margin-top: 6px;">Пришлите изображение, номер дома, цитату или любую надпись через сайт, MAX, WhatsApp, Telegram или почту.</p>
       </div>
       <div class="step-card">
         <div class="step-top">
@@ -1383,7 +1458,7 @@
           <svg class="step-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c.5 4.5-3 6.5-3 10.5a5 5 0 0 0 10 0c0-3-2-5.5-3-7.5-.5 2-2 3-2 3s1-3.5-2-6z"/></svg>
         </div>
         <h3>Обжиг при 850 °C</h3>
-        <p style="font-size: 14px; color: var(--text-muted); margin-top: 6px;">После вашего согласования переносим изображение керамическими красками и обжигаем в печи.</p>
+        <p style="font-size: 14px; color: var(--text-muted); margin-top: 6px;">После вашего согласования переносим изображение или текст керамическими красками и обжигаем в печи.</p>
       </div>
       <div class="step-card">
         <div class="step-top">
@@ -1401,28 +1476,33 @@
   <div class="container">
     <div class="section-head">
       <h2>Частые вопросы</h2>
-      <p>Ответы на основные вопросы о сроке службы, подготовке фотографии и установке таблички на памятник.</p>
+      <p>Ответы на основные вопросы о сроке службы, подготовке изображения или текста и установке таблички.</p>
     </div>
 
     <div class="faq-list">
       <details class="faq-item" open>
-        <summary>Сколько служит фотокерамика и не выгорит ли портрет на солнце?</summary>
-        <p>Керамическая табличка рассчитана на 30–50 и более лет службы на открытом воздухе. При обжиге в печи при температуре 850 °C керамические краски впекаются внутрь стекловидной глазури. Благодаря этому портрет не выгорает от ультрафиолета, не смывается дождями и не трескается от зимних морозов.</p>
+        <summary>Какие таблички, надписи и изображения можно заказать кроме портретов на памятник?</summary>
+        <p>Мы изготавливаем на керамике и металлокерамике таблички с номерами для домов и улиц, таблички с цитатами, любые памятные или декоративные надписи, а также переносим любые изображения — фотографии, рисунки, эмблемы, орнаменты и иллюстрации. Обжиг при 850 °C делает их устойчивыми к солнцу, дождю и морозам на 30–50+ лет.</p>
       </details>
 
       <details class="faq-item">
-        <summary>Как правильно закрепить табличку на гранитный или металлический памятник?</summary>
-        <p>Если выбрана табличка без отверстий, её приклеивают на чистую сухую поверхность памятника с помощью морозостойкого полиуретанового герметика или фасадных «жидких гвоздей» для камня и металла. Если табличка заказана с отверстиями, её дополнительно фиксируют саморезами с дюбелями (рекомендуем использовать нержавеющий крепёж и не перетягивать винты).</p>
+        <summary>Сколько служит фотокерамика и не выгорит ли изображение на солнце?</summary>
+        <p>Керамическая табличка рассчитана на 30–50 и более лет службы на открытом воздухе. При обжиге в печи при температуре 850 °C керамические краски впекаются внутрь стекловидной глазури. Благодаря этому портрет, номер дома, цитата или рисунок не выгорают от ультрафиолета, не смываются дождями и не трескаются от зимних морозов.</p>
       </details>
 
       <details class="faq-item">
-        <summary>Что делать, если фотография есть только на бумаге, а не в электронном виде?</summary>
-        <p>Если вы в Тольятти, вы можете принести бумажный снимок в мастерскую — мы сами отсканируем его в высоком разрешении и вернём оригинал. Если вы из другого города, просто сфотографируйте снимок на телефон при дневном свете у окна (без вспышки и бликов) и отправьте нам в MAX, Telegram или WhatsApp.</p>
+        <summary>Как правильно закрепить табличку на памятник, фасад дома или забор?</summary>
+        <p>Если выбрана табличка без отверстий, её приклеивают на чистую сухую поверхность с помощью морозостойкого полиуретанового герметика или фасадных «жидких гвоздей» для камня, металла или дерева. Если табличка заказана с отверстиями, её дополнительно фиксируют саморезами с дюбелями (рекомендуем использовать нержавеющий крепёж и не перетягивать винты).</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Что делать, если фотография или рисунок есть только на бумаге?</summary>
+        <p>Если вы в Тольятти, вы можете принести бумажный снимок или картинку в мастерскую — мы сами отсканируем в высоком разрешении и вернём оригинал. Если вы из другого города, просто сфотографируйте материал на телефон при дневном свете у окна (без вспышки и бликов) и отправьте нам в MAX, Telegram или WhatsApp.</p>
       </details>
 
       <details class="faq-item">
         <summary>Когда нужно оплачивать заказ?</summary>
-        <p>Подготовка цифрового макета бесплатна. Сначала дизайнер делает макет с учётом ваших пожеланий и присылает вам на согласование. Оплата производится только после того, как вы проверили написание ФИО, дат и утвердили внешний вид портрета.</p>
+        <p>Подготовка цифрового макета бесплатна. Сначала дизайнер делает макет с учётом ваших пожеланий (текста, цитаты, номера дома или изображения) и присылает вам на согласование. Оплата производится только после того, как вы проверили написание и утвердили внешний вид.</p>
       </details>
 
       <details class="faq-item">
@@ -1438,7 +1518,7 @@
     <div class="footer-grid">
       <div>
         <h3 class="serif" style="font-size: 22px; margin-bottom: 10px;">Мастерская «Легенда»</h3>
-        <p style="font-size: 14px; color: #B8B3A8; margin-bottom: 8px;">Изготовление долговечных керамических и металлокерамических портретов и табличек на памятники (срок службы 30–50+ лет).</p>
+        <p style="font-size: 14px; color: #B8B3A8; margin-bottom: 8px;">Изготовление долговечных керамических и металлокерамических портретов, табличек на памятники, номеров для домов, цитат, любых надписей и изображений (срок службы 30–50+ лет).</p>
         <p style="font-size: 13px; color: #8E897E; margin-bottom: 8px;">г. Тольятти • Доставка СДЭК и Почтой России</p>
         <p style="font-size: 12.5px; color: #B8B3A8;">Сотрудничаем с ритуальными агентствами и гранитными мастерскими — оптовые условия по запросу.</p>
       </div>
@@ -1455,6 +1535,7 @@
       <div>
         <h4 style="margin-bottom: 10px;">Навигация</h4>
         <p style="font-size: 14px; line-height: 2;">
+          <a href="#directions">Номера домов, цитаты и изображения</a><br />
           <a href="#durability">Надёжность и материалы</a><br />
           <a href="#works">Примеры работ</a><br />
           <a href="#catalog">Размеры и цены</a><br />
@@ -1480,7 +1561,7 @@
     <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 12px;">Оставьте контакты — мы свяжемся с вами для бесплатной подготовки макета.</p>
 
     <div class="info-note">
-      Фотографию для изготовления портрета мы запросим в ответном сообщении в выбранном мессенджере или по почте.
+      Изображение, фотографию, номер дома, цитату или текст надписи мы уточним и согласуем в выбранном мессенджере или по почте.
     </div>
 
     <div id="orderStatusBanner" class="status-banner"></div>
@@ -1509,7 +1590,7 @@
 
       <div class="field-group" style="margin-bottom: 16px;">
         <label>Параметры заказа</label>
-        <textarea name="Детали_заказа" id="orderSummaryField" rows="4" required></textarea>
+        <textarea name="Детали_заказа" id="orderSummaryField" rows="4" oninput="updateMailtoFallback()" required></textarea>
       </div>
 
       <button type="submit" id="orderSubmitBtn" class="btn btn-primary" style="width: 100%;">Отправить заявку в мастерскую</button>
@@ -1537,13 +1618,13 @@
     <h3 class="serif" style="font-size: 22px; margin-bottom: 8px;">Написать в мессенджер MAX</h3>
     <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 14px;">Откройте приложение MAX или веб-версию, нажмите <strong>«Контакты» → «+» → «Найти по номеру»</strong> и введите:</p>
     <div style="background: var(--surface-alt); padding: 14px; border-radius: 10px; font-size: 20px; font-weight: 700; margin-bottom: 16px;">
-      +7 (902) 237-03-73
+      +7 (908) 406-24-76
     </div>
     <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
       <button type="button" class="btn btn-outline" onclick="copyMaxPhone()">Скопировать номер</button>
       <a href="https://max.ru" target="_blank" rel="noopener" class="btn btn-primary" style="background:#1E5EFF;">Открыть MAX (max.ru)</a>
     </div>
-    <p id="copyNotice" style="font-size: 13px; color: #229B54; margin-top: 10px; display: none;">Номер +79022370373 скопирован в буфер обмена</p>
+    <p id="copyNotice" style="font-size: 13px; color: #229B54; margin-top: 10px; display: none;">Номер +79084062476 скопирован в буфер обмена</p>
   </div>
 </div>
 
@@ -1614,13 +1695,68 @@
   ];
 
   const CATALOG_ITEMS = [
-    { cat: "rect", title: "Табличка только с надписью", meta: "ФИО и даты жизни, классическая рамка или виньетки", price: "от 600 ₽", shape: "rect-h", size: "13x18", layout: "text-only", featured: false },
-    { cat: "oval", title: "Овал 9 × 12 см", meta: "Ч/Б портрет — 850 ₽ • С надписью — 900 ₽", price: "от 850 ₽", shape: "oval", size: "9x12", layout: "portrait-text", featured: false },
-    { cat: "oval", title: "Овал 13 × 18 см", meta: "Ч/Б портрет — 950 ₽ • С надписью — 1 000 ₽", price: "950 ₽", shape: "oval", size: "13x18", layout: "portrait-only", featured: true },
-    { cat: "oval", title: "Овал 15 × 20 см", meta: "Ч/Б или цветной портрет с надписью", price: "от 1 150 ₽", shape: "oval", size: "15x20", layout: "portrait-text", featured: false },
-    { cat: "rect", title: "Прямоугольник 13 × 18 см (портрет)", meta: "Портрет 950 ₽ • Портрет + надпись 1 000 ₽", price: "950 ₽", shape: "rect-v", size: "13x18", layout: "portrait-only", featured: false },
-    { cat: "arch", title: "Арка 15 × 20 см", meta: "Фигурная керамическая арка с портретом и ФИО", price: "от 1 250 ₽", shape: "arch", size: "15x20", layout: "portrait-text", featured: false }
+    { cat: "rect", title: "Табличка с надписью / номером дома / цитатой", meta: "Номера домов, цитаты, любые надписи, классическая рамка или виньетки", price: "от 600 ₽", shape: "rect-h", size: "13x18", layout: "text-only", featured: false },
+    { cat: "oval", title: "Овал 9 × 12 см", meta: "Ч/Б портрет или рисунок — 850 ₽ • С надписью — 900 ₽", price: "от 850 ₽", shape: "oval", size: "9x12", layout: "portrait-text", featured: false },
+    { cat: "oval", title: "Овал 13 × 18 см", meta: "Ч/Б портрет или изображение — 950 ₽ • С надписью — 1 000 ₽", price: "950 ₽", shape: "oval", size: "13x18", layout: "portrait-only", featured: true },
+    { cat: "oval", title: "Овал 15 × 20 см", meta: "Ч/Б или цветное изображение / портрет с надписью", price: "от 1 150 ₽", shape: "oval", size: "15x20", layout: "portrait-text", featured: false },
+    { cat: "rect", title: "Прямоугольник 13 × 18 см", meta: "Изображение 950 ₽ • Изображение + надпись 1 000 ₽", price: "950 ₽", shape: "rect-v", size: "13x18", layout: "portrait-only", featured: false },
+    { cat: "arch", title: "Арка 15 × 20 см", meta: "Фигурная керамическая арка с изображением или портретом и текстом", price: "от 1 250 ₽", shape: "arch", size: "15x20", layout: "portrait-text", featured: false }
   ];
+
+  function presetHouseNumber() {
+    setShape("rect-h");
+    document.getElementById("sizeSelect").value = "13x18";
+    document.getElementById("colorSelect").value = "bw";
+    document.getElementById("layoutSelect").value = "text-only";
+    document.getElementById("frameSelect").value = "corners";
+    document.getElementById("inSurname").value = "ДОМ № 24";
+    document.getElementById("inName").value = "ул. Лесная";
+    document.getElementById("inDates").value = "";
+    document.getElementById("inEpitaph").value = "";
+    updateText();
+    recalc();
+    document.getElementById("builder").scrollIntoView({ behavior: "smooth" });
+  }
+
+  function presetCustomImage() {
+    setShape("rect-v");
+    document.getElementById("sizeSelect").value = "13x18";
+    document.getElementById("colorSelect").value = "color";
+    document.getElementById("layoutSelect").value = "portrait-only";
+    document.getElementById("frameSelect").value = "none";
+    recalc();
+    document.getElementById("builder").scrollIntoView({ behavior: "smooth" });
+  }
+
+  function presetQuote() {
+    setShape("rect-h");
+    document.getElementById("sizeSelect").value = "15x20";
+    document.getElementById("colorSelect").value = "bw";
+    document.getElementById("layoutSelect").value = "text-only";
+    document.getElementById("frameSelect").value = "ornate";
+    document.getElementById("inSurname").value = "ЦИТАТА";
+    document.getElementById("inName").value = "";
+    document.getElementById("inDates").value = "";
+    document.getElementById("inEpitaph").value = "«Память хранит самое светлое»";
+    updateText();
+    recalc();
+    document.getElementById("builder").scrollIntoView({ behavior: "smooth" });
+  }
+
+  function presetAnyText() {
+    setShape("rect-h");
+    document.getElementById("sizeSelect").value = "13x18";
+    document.getElementById("colorSelect").value = "bw";
+    document.getElementById("layoutSelect").value = "text-only";
+    document.getElementById("frameSelect").value = "ornate";
+    document.getElementById("inSurname").value = "ВАША НАДПИСЬ";
+    document.getElementById("inName").value = "Дополнительная строка";
+    document.getElementById("inDates").value = "";
+    document.getElementById("inEpitaph").value = "";
+    updateText();
+    recalc();
+    document.getElementById("builder").scrollIntoView({ behavior: "smooth" });
+  }
 
   function tryNextImage(imgEl, workIdx, attemptIdx) {
     const list = WORKS_CONFIG[workIdx].files;
@@ -1883,7 +2019,7 @@
   function submitBuilderOrder() {
     const shapeNames = { "oval": "Овал", "rect-v": "Прямоугольник вертикальный", "rect-h": "Прямоугольник горизонтальный", "arch": "Арка" };
     const colorNames = { "bw": "Чёрно-белое", "color": "Цветное" };
-    const layoutNames = { "portrait-text": "Портрет + надпись", "portrait-only": "Только портрет", "text-only": "Только надпись" };
+    const layoutNames = { "portrait-text": "Изображение / фото + надпись", "portrait-only": "Только изображение / фото", "text-only": "Только надпись / номер дома / цитата" };
     const frameNames = { "none": "Без рамки", "ornate": "Узор по периметру", "corners": "Угловые виньетки" };
     const fontNames = { "font-serif": "Классический с засечками", "font-sans": "Строгий прямой", "font-italic": "Каллиграфический курсив" };
 
@@ -1898,14 +2034,17 @@
 
     const extras = [];
     if (document.getElementById("optHoles").checked) extras.push("отверстия");
-    if (document.getElementById("optRetouch").checked) extras.push("реставрация фото");
+    if (document.getElementById("optRetouch").checked) extras.push("реставрация / доработка изображения");
     if (document.getElementById("optClothes").checked) extras.push("замена одежды/фона");
 
     let fioLine = "";
     if (layoutVal !== "portrait-only") {
       const ep = document.getElementById("inEpitaph").value.trim();
-      fioLine = "\nШрифт: " + font + "\nТекст: " + document.getElementById("inSurname").value + " " + document.getElementById("inName").value +
-        " (" + document.getElementById("inDates").value + ")" + (ep ? " — «" + ep + "»" : "");
+      const dt = document.getElementById("inDates").value.trim();
+      const nm = document.getElementById("inName").value.trim();
+      const sn = document.getElementById("inSurname").value.trim();
+      const combined = [sn, nm].filter(Boolean).join(" ") + (dt ? " (" + dt + ")" : "") + (ep ? " — «" + ep + "»" : "");
+      fioLine = "\nШрифт: " + font + "\nТекст: " + combined;
     }
 
     const summary = "Форма: " + shapeNames[currentShape] + ", Размер: " + size + "\n" +
@@ -1966,7 +2105,7 @@
       btn.textContent = "Отправить заявку в мастерскую";
       if (data.success === "true" || data.success === true) {
         banner.className = "status-banner success";
-        banner.innerHTML = "<strong>Заявка успешно отправлена!</strong><br>Мы свяжемся с вами в ближайшее время в выбранном мессенджере или по телефону для согласования фото и бесплатного макета.";
+        banner.innerHTML = "<strong>Заявка успешно отправлена!</strong><br>Мы свяжемся с вами в ближайшее время в выбранном мессенджере или по телефону для согласования макета.";
       } else {
         banner.className = "status-banner error";
         banner.innerHTML = "Не удалось отправить автоматически. Нажмите на ссылку ниже, чтобы отправить заказ через вашу почту, или напишите нам в Telegram / MAX.";
@@ -1990,7 +2129,7 @@
   }
 
   function copyMaxPhone() {
-    navigator.clipboard.writeText("+79022370373").then(() => {
+    navigator.clipboard.writeText("+79084062476").then(() => {
       document.getElementById("copyNotice").style.display = "block";
     });
   }
