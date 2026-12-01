@@ -252,23 +252,6 @@
     .section-head h2 { font-size: 30px; margin-bottom: 8px; }
     .section-head p { color: var(--text-muted); font-size: 16px; }
 
-    .owner-bar {
-      background: #FFFDF8;
-      border: 1px dashed var(--accent);
-      border-radius: var(--radius);
-      padding: 16px 20px;
-      margin-bottom: 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .owner-bar-text { font-size: 14px; color: var(--text); }
-    .owner-bar-text span { color: var(--text-muted); display: block; font-size: 13px; }
-    .owner-bar-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-
     .works-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -303,21 +286,11 @@
       display: block;
     }
 
-    .work-placeholder {
+    .work-fallback {
       padding: 20px;
       text-align: center;
       color: var(--text-muted);
       font-size: 13px;
-    }
-
-    .work-placeholder code {
-      display: block;
-      margin: 6px 0 10px;
-      font-size: 11px;
-      background: #fff;
-      padding: 4px 8px;
-      border-radius: 6px;
-      word-break: break-all;
     }
 
     .work-body {
@@ -723,20 +696,6 @@
       <p>Реальные фотографии готовых табличек и портретов после обжига. Нажмите на фото, чтобы рассмотреть детали.</p>
     </div>
 
-    <div class="owner-bar" id="ownerBar">
-      <div class="owner-bar-text">
-        <strong>Быстрое встраивание фото в сайт</strong>
-        <span>Выберите все 6 фотографий с телефона, затем нажмите «Скачать готовый index.html» и загрузите новый файл на GitHub.</span>
-      </div>
-      <div class="owner-bar-actions">
-        <label class="btn btn-outline" style="padding: 9px 14px; font-size: 13px;">
-          Выбрать 6 фото с телефона
-          <input type="file" accept="image/*" multiple style="display:none" onchange="handleBulkUpload(event)">
-        </label>
-        <button type="button" class="btn btn-primary" style="padding: 9px 14px; font-size: 13px;" onclick="exportStandaloneHtml()">Скачать готовый index.html</button>
-      </div>
-    </div>
-
     <div class="works-grid" id="worksGrid"></div>
   </div>
 </section>
@@ -1007,7 +966,7 @@
   const WORKS_CONFIG = [
     {
       id: "work1",
-      file: "26323_2.jpg",
+      files: ["26323_2.jpg", "26323.jpg", "26323_2.jpeg", "26323.jpeg", "26323_2.JPG", "26323.JPG"],
       tag: "Прямоугольная табличка",
       title: "Табличка с надписью и узорной рамкой",
       desc: "Чёрно-белая керамика с чётким контрастным шрифтом и декоративным обрамлением по периметру.",
@@ -1016,7 +975,7 @@
     },
     {
       id: "work2",
-      file: "26322_2.jpg",
+      files: ["26322_2.jpg", "26322.jpg", "26322_2.jpeg", "26322.jpeg", "26322_2.JPG", "26322.JPG"],
       tag: "Овал с портретом и ФИО",
       title: "Чёрно-белый овал с портретом и датами",
       desc: "Классический вертикальный овал с портретом, узорной рамкой и памятной надписью.",
@@ -1025,7 +984,7 @@
     },
     {
       id: "work3",
-      file: "26321_2.jpg",
+      files: ["26321_2.jpg", "26321.jpg", "26321_2.jpeg", "26321.jpeg", "26321_2.JPG", "26321.JPG"],
       tag: "Цветной портрет в овале",
       title: "Цветной портрет в узорной рамке",
       desc: "Естественная цветопередача после высокотемпературного обжига, отверстия под крепёж.",
@@ -1034,7 +993,7 @@
     },
     {
       id: "work4",
-      file: "23105_2.jpg",
+      files: ["23105_2.jpg", "23105.jpg", "23105_2.jpeg", "23105.jpeg", "23105_2.JPG", "23105.JPG"],
       tag: "Цветной овал (портрет)",
       title: "Цветной женский портрет на светлом фоне",
       desc: "Глянцевая керамическая глазурь, защищающая изображение от выгорания на солнце и влаги.",
@@ -1043,7 +1002,7 @@
     },
     {
       id: "work5",
-      file: "39e4da30-79c4-47fa-8063-f70e4d00f200-1_all_391.jpg",
+      files: ["39e4da30-79c4-47fa-8063-f70e4d00f200-1_all_391.jpg", "39e4da30-79c4-47fa-8063-f70e4d00f200-1_all_391.jpeg", "39e4da30-79c4-47fa-8063-f70e4d00f200-1_all_391.JPG", "work5.jpg"],
       tag: "Арочная форма",
       title: "Арочная табличка с портретом и надписью",
       desc: "Фигурная арочная форма с мягким переходом фона, ФИО и датами жизни.",
@@ -1052,7 +1011,7 @@
     },
     {
       id: "work6",
-      file: "39e4da30-79c4-47fa-8063-f70e4d00f200-1_all_446.jpg",
+      files: ["39e4da30-79c4-47fa-8063-f70e4d00f200-1_all_446.jpg", "39e4da30-79c4-47fa-8063-f70e4d00f200-1_all_446.jpeg", "39e4da30-79c4-47fa-8063-f70e4d00f200-1_all_446.JPG", "work6.jpg"],
       tag: "Прямоугольная табличка",
       title: "Табличка с угловыми виньетками",
       desc: "Строгая рамка с декоративными уголками и крупной читаемой надписью.",
@@ -1070,30 +1029,32 @@
     { cat: "arch", title: "Арка 15 × 20 см", meta: "Фигурная керамическая арка с портретом и ФИО", price: "от 1 250 ₽", shape: "arch", size: "15x20", layout: "portrait-text" }
   ];
 
-  let customImages = {};
-  try {
-    customImages = JSON.parse(localStorage.getItem("legenda_works_v2") || "{}");
-  } catch (e) {}
+  function tryNextImage(imgEl, workIdx, attemptIdx) {
+    const list = WORKS_CONFIG[workIdx].files;
+    if (attemptIdx + 1 < list.length) {
+      imgEl.dataset.attempt = attemptIdx + 1;
+      imgEl.src = list[attemptIdx + 1];
+    } else {
+      imgEl.style.display = "none";
+      const fb = document.getElementById("fb_" + WORKS_CONFIG[workIdx].id);
+      if (fb) fb.style.display = "block";
+    }
+  }
 
   function renderWorks() {
     const grid = document.getElementById("worksGrid");
     if (!grid) return;
     grid.innerHTML = "";
     WORKS_CONFIG.forEach((w, idx) => {
-      const src = customImages[w.id] || w.file;
       const card = document.createElement("div");
       card.className = "work-card";
       card.innerHTML = `
         <div class="work-img-wrap" onclick="openLightbox('${w.id}')">
-          <img src="${src}" alt="${w.title}" id="img_${w.id}"
-               onerror="this.style.display='none'; document.getElementById('ph_${w.id}').style.display='block';" />
-          <div class="work-placeholder" id="ph_${w.id}" style="display:none;" onclick="event.stopPropagation()">
-            <strong>Ожидается файл в репозитории:</strong>
-            <code>${w.file}</code>
-            <label class="btn btn-outline" style="padding: 6px 12px; font-size: 12px;">
-              Загрузить фото с телефона
-              <input type="file" accept="image/*" style="display:none" onchange="uploadSingleWork(event, '${w.id}')" />
-            </label>
+          <img src="${w.files[0]}" alt="${w.title}" id="img_${w.id}" data-attempt="0"
+               onerror="tryNextImage(this, ${idx}, parseInt(this.dataset.attempt || '0', 10))" />
+          <div class="work-fallback" id="fb_${w.id}" style="display:none;">
+            <strong>Образец мастерской «Легенда»</strong>
+            <span style="display:block; margin-top:4px;">${w.title}</span>
           </div>
         </div>
         <div class="work-body">
@@ -1108,78 +1069,6 @@
       `;
       grid.appendChild(card);
     });
-  }
-
-  function resizeAndEncodeImage(file, callback) {
-    const reader = new FileReader();
-    reader.onload = function(ev) {
-      const img = new Image();
-      img.onload = function() {
-        const maxSide = 900;
-        let w = img.width;
-        let h = img.height;
-        if (w > maxSide || h > maxSide) {
-          if (w > h) { h = Math.round(h * maxSide / w); w = maxSide; }
-          else { w = Math.round(w * maxSide / h); h = maxSide; }
-        }
-        const canvas = document.createElement("canvas");
-        canvas.width = w;
-        canvas.height = h;
-        const ctx = canvas.getContext("2d");
-        ctx.drawImage(img, 0, 0, w, h);
-        callback(canvas.toDataURL("image/jpeg", 0.85));
-      };
-      img.src = ev.target.result;
-    };
-    reader.readAsDataURL(file);
-  }
-
-  function uploadSingleWork(e, id) {
-    const file = e.target.files[0];
-    if (!file) return;
-    resizeAndEncodeImage(file, function(dataUrl) {
-      customImages[id] = dataUrl;
-      try { localStorage.setItem("legenda_works_v2", JSON.stringify(customImages)); } catch (err) {}
-      renderWorks();
-    });
-  }
-
-  function handleBulkUpload(e) {
-    const files = Array.from(e.target.files);
-    if (!files.length) return;
-    files.forEach((file, i) => {
-      const match = WORKS_CONFIG.find(w => w.file.toLowerCase() === file.name.toLowerCase()) || WORKS_CONFIG[i];
-      if (!match) return;
-      resizeAndEncodeImage(file, function(dataUrl) {
-        customImages[match.id] = dataUrl;
-        try { localStorage.setItem("legenda_works_v2", JSON.stringify(customImages)); } catch (err) {}
-        renderWorks();
-      });
-    });
-  }
-
-  function exportStandaloneHtml() {
-    const clone = document.documentElement.cloneNode(true);
-    const bar = clone.querySelector("#ownerBar");
-    if (bar) bar.remove();
-    const scriptTags = clone.querySelectorAll("script");
-    const lastScript = scriptTags[scriptTags.length - 1];
-    if (lastScript) {
-      const updatedWorks = WORKS_CONFIG.map(w => ({
-        ...w,
-        file: customImages[w.id] || w.file
-      }));
-      lastScript.textContent = lastScript.textContent.replace(
-        /const WORKS_CONFIG = \[[\s\S]*?\];/,
-        "const WORKS_CONFIG = " + JSON.stringify(updatedWorks) + ";"
-      );
-    }
-    const doctype = "<!DOCTYPE html>" + String.fromCharCode(10);
-    const blob = new Blob([doctype + clone.outerHTML], { type: "text/html;charset=utf-8" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "index.html";
-    a.click();
   }
 
   function openLightbox(id) {
